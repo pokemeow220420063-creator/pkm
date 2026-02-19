@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local env
+.env
+
+# Logs & runtime outputs
+logs/
+errors.log
+captchas/
+*.bat
+
+# Build artifacts (Nuitka/PyInstaller etc.)
+main.build/
+main.dist/
+main.onefile-build/
+*.exe
+*.dll
+*.pyd
+*.bin

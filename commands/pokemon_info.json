@@ -1,0 +1,6002 @@
+{
+  "bulbasaur": {
+    "Rarity": "Uncommon"
+  },
+  "ivysaur": {
+    "Rarity": "Rare"
+  },
+  "venusaur": {
+    "Rarity": "Super rare"
+  },
+  "charmander": {
+    "Rarity": "Uncommon"
+  },
+  "charmeleon": {
+    "Rarity": "Rare"
+  },
+  "charizard": {
+    "Rarity": "Super rare"
+  },
+  "squirtle": {
+    "Rarity": "Uncommon"
+  },
+  "wartortle": {
+    "Rarity": "Rare"
+  },
+  "blastoise": {
+    "Rarity": "Super rare"
+  },
+  "caterpie": {
+    "Rarity": "Common"
+  },
+  "metapod": {
+    "Rarity": "Uncommon"
+  },
+  "butterfree": {
+    "Rarity": "Rare"
+  },
+  "weedle": {
+    "Rarity": "Common"
+  },
+  "kakuna": {
+    "Rarity": "Uncommon"
+  },
+  "beedrill": {
+    "Rarity": "Rare"
+  },
+  "pidgey": {
+    "Rarity": "Common"
+  },
+  "pidgeotto": {
+    "Rarity": "Uncommon"
+  },
+  "pidgeot": {
+    "Rarity": "Rare"
+  },
+  "rattata": {
+    "Rarity": "Common"
+  },
+  "raticate": {
+    "Rarity": "Uncommon"
+  },
+  "spearow": {
+    "Rarity": "Common"
+  },
+  "fearow": {
+    "Rarity": "Uncommon"
+  },
+  "ekans": {
+    "Rarity": "Common"
+  },
+  "arbok": {
+    "Rarity": "Uncommon"
+  },
+  "pikachu": {
+    "Rarity": "Uncommon"
+  },
+  "raichu": {
+    "Rarity": "Rare"
+  },
+  "sandshrew": {
+    "Rarity": "Common"
+  },
+  "sandslash": {
+    "Rarity": "Uncommon"
+  },
+  "nidoranf": {
+    "Rarity": "Common"
+  },
+  "nidorina": {
+    "Rarity": "Uncommon"
+  },
+  "nidoqueen": {
+    "Rarity": "Rare"
+  },
+  "nidoranm": {
+    "Rarity": "Common"
+  },
+  "nidorino": {
+    "Rarity": "Uncommon"
+  },
+  "nidoking": {
+    "Rarity": "Rare"
+  },
+  "clefairy": {
+    "Rarity": "Uncommon"
+  },
+  "clefable": {
+    "Rarity": "Rare"
+  },
+  "vulpix": {
+    "Rarity": "Uncommon"
+  },
+  "ninetales": {
+    "Rarity": "Rare"
+  },
+  "jigglypuff": {
+    "Rarity": "Uncommon"
+  },
+  "wigglytuff": {
+    "Rarity": "Rare"
+  },
+  "zubat": {
+    "Rarity": "Common"
+  },
+  "golbat": {
+    "Rarity": "Uncommon"
+  },
+  "oddish": {
+    "Rarity": "Common"
+  },
+  "gloom": {
+    "Rarity": "Uncommon"
+  },
+  "vileplume": {
+    "Rarity": "Rare"
+  },
+  "paras": {
+    "Rarity": "Common"
+  },
+  "parasect": {
+    "Rarity": "Uncommon"
+  },
+  "venonat": {
+    "Rarity": "Common"
+  },
+  "venomoth": {
+    "Rarity": "Uncommon"
+  },
+  "diglett": {
+    "Rarity": "Common"
+  },
+  "dugtrio": {
+    "Rarity": "Uncommon"
+  },
+  "meowth": {
+    "Rarity": "Common"
+  },
+  "persian": {
+    "Rarity": "Uncommon"
+  },
+  "psyduck": {
+    "Rarity": "Common"
+  },
+  "golduck": {
+    "Rarity": "Uncommon"
+  },
+  "mankey": {
+    "Rarity": "Common"
+  },
+  "primeape": {
+    "Rarity": "Uncommon"
+  },
+  "growlithe": {
+    "Rarity": "Uncommon"
+  },
+  "arcanine": {
+    "Rarity": "Rare"
+  },
+  "poliwag": {
+    "Rarity": "Common"
+  },
+  "poliwhirl": {
+    "Rarity": "Uncommon"
+  },
+  "poliwrath": {
+    "Rarity": "Rare"
+  },
+  "abra": {
+    "Rarity": "Common"
+  },
+  "kadabra": {
+    "Rarity": "Uncommon"
+  },
+  "alakazam": {
+    "Rarity": "Super rare"
+  },
+  "machop": {
+    "Rarity": "Common"
+  },
+  "machoke": {
+    "Rarity": "Uncommon"
+  },
+  "machamp": {
+    "Rarity": "Super rare"
+  },
+  "bellsprout": {
+    "Rarity": "Common"
+  },
+  "weepinbell": {
+    "Rarity": "Uncommon"
+  },
+  "victreebel": {
+    "Rarity": "Rare"
+  },
+  "tentacool": {
+    "Rarity": "Uncommon"
+  },
+  "tentacruel": {
+    "Rarity": "Rare"
+  },
+  "geodude": {
+    "Rarity": "Common"
+  },
+  "graveler": {
+    "Rarity": "Uncommon"
+  },
+  "golem": {
+    "Rarity": "Rare"
+  },
+  "ponyta": {
+    "Rarity": "Uncommon"
+  },
+  "rapidash": {
+    "Rarity": "Rare"
+  },
+  "slowpoke": {
+    "Rarity": "Uncommon"
+  },
+  "slowbro": {
+    "Rarity": "Rare"
+  },
+  "magnemite": {
+    "Rarity": "Common"
+  },
+  "magneton": {
+    "Rarity": "Uncommon"
+  },
+  "farfetchd": {
+    "Rarity": "Rare"
+  },
+  "doduo": {
+    "Rarity": "Uncommon"
+  },
+  "dodrio": {
+    "Rarity": "Rare"
+  },
+  "seel": {
+    "Rarity": "Common"
+  },
+  "dewgong": {
+    "Rarity": "Rare"
+  },
+  "grimer": {
+    "Rarity": "Common"
+  },
+  "muk": {
+    "Rarity": "Rare"
+  },
+  "shellder": {
+    "Rarity": "Common"
+  },
+  "cloyster": {
+    "Rarity": "Rare"
+  },
+  "gastly": {
+    "Rarity": "Common"
+  },
+  "haunter": {
+    "Rarity": "Uncommon"
+  },
+  "gengar": {
+    "Rarity": "Super rare"
+  },
+  "onix": {
+    "Rarity": "Rare"
+  },
+  "drowzee": {
+    "Rarity": "Common"
+  },
+  "hypno": {
+    "Rarity": "Rare"
+  },
+  "krabby": {
+    "Rarity": "Common"
+  },
+  "kingler": {
+    "Rarity": "Rare"
+  },
+  "voltorb": {
+    "Rarity": "Common"
+  },
+  "electrode": {
+    "Rarity": "Rare"
+  },
+  "exeggcute": {
+    "Rarity": "Uncommon"
+  },
+  "exeggutor": {
+    "Rarity": "Rare"
+  },
+  "cubone": {
+    "Rarity": "Common"
+  },
+  "marowak": {
+    "Rarity": "Rare"
+  },
+  "hitmonlee": {
+    "Rarity": "Rare"
+  },
+  "hitmonchan": {
+    "Rarity": "Rare"
+  },
+  "lickitung": {
+    "Rarity": "Rare"
+  },
+  "koffing": {
+    "Rarity": "Common"
+  },
+  "weezing": {
+    "Rarity": "Rare"
+  },
+  "rhyhorn": {
+    "Rarity": "Uncommon"
+  },
+  "rhydon": {
+    "Rarity": "Rare"
+  },
+  "chansey": {
+    "Rarity": "Rare"
+  },
+  "tangela": {
+    "Rarity": "Uncommon"
+  },
+  "kangaskhan": {
+    "Rarity": "Rare"
+  },
+  "horsea": {
+    "Rarity": "Common"
+  },
+  "seadra": {
+    "Rarity": "Uncommon"
+  },
+  "goldeen": {
+    "Rarity": "Common"
+  },
+  "seaking": {
+    "Rarity": "Rare"
+  },
+  "staryu": {
+    "Rarity": "Common"
+  },
+  "starmie": {
+    "Rarity": "Rare"
+  },
+  "mrmime": {
+    "Rarity": "Rare"
+  },
+  "scyther": {
+    "Rarity": "Rare"
+  },
+  "jynx": {
+    "Rarity": "Rare"
+  },
+  "electabuzz": {
+    "Rarity": "Rare"
+  },
+  "magmar": {
+    "Rarity": "Rare"
+  },
+  "pinsir": {
+    "Rarity": "Rare"
+  },
+  "tauros": {
+    "Rarity": "Rare"
+  },
+  "magikarp": {
+    "Rarity": "Common"
+  },
+  "gyarados": {
+    "Rarity": "Rare"
+  },
+  "lapras": {
+    "Rarity": "Super rare"
+  },
+  "ditto": {
+    "Rarity": "Super rare"
+  },
+  "eevee": {
+    "Rarity": "Rare"
+  },
+  "vaporeon": {
+    "Rarity": "Super rare"
+  },
+  "jolteon": {
+    "Rarity": "Super rare"
+  },
+  "flareon": {
+    "Rarity": "Super rare"
+  },
+  "porygon": {
+    "Rarity": "Uncommon"
+  },
+  "omanyte": {
+    "Rarity": "Uncommon"
+  },
+  "omastar": {
+    "Rarity": "Super rare"
+  },
+  "kabuto": {
+    "Rarity": "Uncommon"
+  },
+  "kabutops": {
+    "Rarity": "Super rare"
+  },
+  "aerodactyl": {
+    "Rarity": "Super rare"
+  },
+  "snorlax": {
+    "Rarity": "Super rare"
+  },
+  "articuno": {
+    "Rarity": "Legendary"
+  },
+  "zapdos": {
+    "Rarity": "Legendary"
+  },
+  "moltres": {
+    "Rarity": "Legendary"
+  },
+  "dratini": {
+    "Rarity": "Uncommon"
+  },
+  "dragonair": {
+    "Rarity": "Rare"
+  },
+  "dragonite": {
+    "Rarity": "Super rare"
+  },
+  "mewtwo": {
+    "Rarity": "Legendary"
+  },
+  "mew": {
+    "Rarity": "Legendary"
+  },
+  "chikorita": {
+    "Rarity": "Uncommon"
+  },
+  "bayleef": {
+    "Rarity": "Rare"
+  },
+  "meganium": {
+    "Rarity": "Super rare"
+  },
+  "cyndaquil": {
+    "Rarity": "Uncommon"
+  },
+  "quilava": {
+    "Rarity": "Rare"
+  },
+  "typhlosion": {
+    "Rarity": "Super rare"
+  },
+  "totodile": {
+    "Rarity": "Uncommon"
+  },
+  "croconaw": {
+    "Rarity": "Rare"
+  },
+  "feraligatr": {
+    "Rarity": "Super rare"
+  },
+  "sentret": {
+    "Rarity": "Common"
+  },
+  "furret": {
+    "Rarity": "Uncommon"
+  },
+  "hoothoot": {
+    "Rarity": "Common"
+  },
+  "noctowl": {
+    "Rarity": "Uncommon"
+  },
+  "ledyba": {
+    "Rarity": "Common"
+  },
+  "ledian": {
+    "Rarity": "Uncommon"
+  },
+  "spinarak": {
+    "Rarity": "Common"
+  },
+  "ariados": {
+    "Rarity": "Uncommon"
+  },
+  "crobat": {
+    "Rarity": "Rare"
+  },
+  "chinchou": {
+    "Rarity": "Common"
+  },
+  "lanturn": {
+    "Rarity": "Rare"
+  },
+  "pichu": {
+    "Rarity": "Uncommon"
+  },
+  "cleffa": {
+    "Rarity": "Uncommon"
+  },
+  "igglybuff": {
+    "Rarity": "Uncommon"
+  },
+  "togepi": {
+    "Rarity": "Uncommon"
+  },
+  "togetic": {
+    "Rarity": "Rare"
+  },
+  "natu": {
+    "Rarity": "Common"
+  },
+  "xatu": {
+    "Rarity": "Uncommon"
+  },
+  "mareep": {
+    "Rarity": "Common"
+  },
+  "flaaffy": {
+    "Rarity": "Uncommon"
+  },
+  "ampharos": {
+    "Rarity": "Super rare"
+  },
+  "bellossom": {
+    "Rarity": "Rare"
+  },
+  "marill": {
+    "Rarity": "Uncommon"
+  },
+  "azumarill": {
+    "Rarity": "Rare"
+  },
+  "sudowoodo": {
+    "Rarity": "Rare"
+  },
+  "politoed": {
+    "Rarity": "Rare"
+  },
+  "hoppip": {
+    "Rarity": "Common"
+  },
+  "skiploom": {
+    "Rarity": "Uncommon"
+  },
+  "jumpluff": {
+    "Rarity": "Rare"
+  },
+  "aipom": {
+    "Rarity": "Uncommon"
+  },
+  "sunkern": {
+    "Rarity": "Common"
+  },
+  "sunflora": {
+    "Rarity": "Uncommon"
+  },
+  "yanma": {
+    "Rarity": "Uncommon"
+  },
+  "wooper": {
+    "Rarity": "Common"
+  },
+  "quagsire": {
+    "Rarity": "Uncommon"
+  },
+  "espeon": {
+    "Rarity": "Super rare"
+  },
+  "umbreon": {
+    "Rarity": "Super rare"
+  },
+  "murkrow": {
+    "Rarity": "Uncommon"
+  },
+  "slowking": {
+    "Rarity": "Rare"
+  },
+  "misdreavus": {
+    "Rarity": "Uncommon"
+  },
+  "unown": {
+    "Rarity": "Uncommon"
+  },
+  "wobbuffet": {
+    "Rarity": "Rare"
+  },
+  "girafarig": {
+    "Rarity": "Uncommon"
+  },
+  "pineco": {
+    "Rarity": "Common"
+  },
+  "forretress": {
+    "Rarity": "Rare"
+  },
+  "dunsparce": {
+    "Rarity": "Uncommon"
+  },
+  "gligar": {
+    "Rarity": "Uncommon"
+  },
+  "steelix": {
+    "Rarity": "Super rare"
+  },
+  "snubbull": {
+    "Rarity": "Common"
+  },
+  "granbull": {
+    "Rarity": "Rare"
+  },
+  "qwilfish": {
+    "Rarity": "Uncommon"
+  },
+  "scizor": {
+    "Rarity": "Super rare"
+  },
+  "shuckle": {
+    "Rarity": "Rare"
+  },
+  "heracross": {
+    "Rarity": "Super rare"
+  },
+  "sneasel": {
+    "Rarity": "Uncommon"
+  },
+  "teddiursa": {
+    "Rarity": "Common"
+  },
+  "ursaring": {
+    "Rarity": "Rare"
+  },
+  "slugma": {
+    "Rarity": "Common"
+  },
+  "magcargo": {
+    "Rarity": "Rare"
+  },
+  "swinub": {
+    "Rarity": "Common"
+  },
+  "piloswine": {
+    "Rarity": "Rare"
+  },
+  "corsola": {
+    "Rarity": "Rare"
+  },
+  "remoraid": {
+    "Rarity": "Uncommon"
+  },
+  "octillery": {
+    "Rarity": "Rare"
+  },
+  "delibird": {
+    "Rarity": "Uncommon"
+  },
+  "mantine": {
+    "Rarity": "Rare"
+  },
+  "skarmory": {
+    "Rarity": "Rare"
+  },
+  "houndour": {
+    "Rarity": "Common"
+  },
+  "houndoom": {
+    "Rarity": "Rare"
+  },
+  "kingdra": {
+    "Rarity": "Super rare"
+  },
+  "phanpy": {
+    "Rarity": "Uncommon"
+  },
+  "donphan": {
+    "Rarity": "Rare"
+  },
+  "porygon2": {
+    "Rarity": "Rare"
+  },
+  "stantler": {
+    "Rarity": "Rare"
+  },
+  "smeargle": {
+    "Rarity": "Rare"
+  },
+  "tyrogue": {
+    "Rarity": "Uncommon"
+  },
+  "hitmontop": {
+    "Rarity": "Rare"
+  },
+  "smoochum": {
+    "Rarity": "Uncommon"
+  },
+  "elekid": {
+    "Rarity": "Uncommon"
+  },
+  "magby": {
+    "Rarity": "Uncommon"
+  },
+  "miltank": {
+    "Rarity": "Rare"
+  },
+  "blissey": {
+    "Rarity": "Super rare"
+  },
+  "raikou": {
+    "Rarity": "Legendary"
+  },
+  "entei": {
+    "Rarity": "Legendary"
+  },
+  "suicune": {
+    "Rarity": "Legendary"
+  },
+  "larvitar": {
+    "Rarity": "Uncommon"
+  },
+  "pupitar": {
+    "Rarity": "Rare"
+  },
+  "tyranitar": {
+    "Rarity": "Super rare"
+  },
+  "lugia": {
+    "Rarity": "Legendary"
+  },
+  "ho-oh": {
+    "Rarity": "Legendary"
+  },
+  "celebi": {
+    "Rarity": "Legendary"
+  },
+  "treecko": {
+    "Rarity": "Uncommon"
+  },
+  "grovyle": {
+    "Rarity": "Rare"
+  },
+  "sceptile": {
+    "Rarity": "Super rare"
+  },
+  "torchic": {
+    "Rarity": "Uncommon"
+  },
+  "combusken": {
+    "Rarity": "Rare"
+  },
+  "blaziken": {
+    "Rarity": "Super rare"
+  },
+  "mudkip": {
+    "Rarity": "Uncommon"
+  },
+  "marshtomp": {
+    "Rarity": "Rare"
+  },
+  "swampert": {
+    "Rarity": "Super rare"
+  },
+  "poochyena": {
+    "Rarity": "Common"
+  },
+  "mightyena": {
+    "Rarity": "Uncommon"
+  },
+  "zigzagoon": {
+    "Rarity": "Common"
+  },
+  "linoone": {
+    "Rarity": "Uncommon"
+  },
+  "wurmple": {
+    "Rarity": "Common"
+  },
+  "silcoon": {
+    "Rarity": "Uncommon"
+  },
+  "beautifly": {
+    "Rarity": "Rare"
+  },
+  "cascoon": {
+    "Rarity": "Uncommon"
+  },
+  "dustox": {
+    "Rarity": "Rare"
+  },
+  "lotad": {
+    "Rarity": "Common"
+  },
+  "lombre": {
+    "Rarity": "Uncommon"
+  },
+  "ludicolo": {
+    "Rarity": "Rare"
+  },
+  "seedot": {
+    "Rarity": "Common"
+  },
+  "nuzleaf": {
+    "Rarity": "Uncommon"
+  },
+  "shiftry": {
+    "Rarity": "Rare"
+  },
+  "taillow": {
+    "Rarity": "Common"
+  },
+  "swellow": {
+    "Rarity": "Uncommon"
+  },
+  "wingull": {
+    "Rarity": "Common"
+  },
+  "pelipper": {
+    "Rarity": "Uncommon"
+  },
+  "ralts": {
+    "Rarity": "Uncommon"
+  },
+  "kirlia": {
+    "Rarity": "Rare"
+  },
+  "gardevoir": {
+    "Rarity": "Super rare"
+  },
+  "surskit": {
+    "Rarity": "Common"
+  },
+  "masquerain": {
+    "Rarity": "Uncommon"
+  },
+  "shroomish": {
+    "Rarity": "Common"
+  },
+  "breloom": {
+    "Rarity": "Rare"
+  },
+  "slakoth": {
+    "Rarity": "Uncommon"
+  },
+  "vigoroth": {
+    "Rarity": "Rare"
+  },
+  "slaking": {
+    "Rarity": "Super rare"
+  },
+  "nincada": {
+    "Rarity": "Common"
+  },
+  "ninjask": {
+    "Rarity": "Rare"
+  },
+  "shedinja": {
+    "Rarity": "Rare"
+  },
+  "whismur": {
+    "Rarity": "Common"
+  },
+  "loudred": {
+    "Rarity": "Uncommon"
+  },
+  "exploud": {
+    "Rarity": "Rare"
+  },
+  "makuhita": {
+    "Rarity": "Common"
+  },
+  "hariyama": {
+    "Rarity": "Rare"
+  },
+  "azurill": {
+    "Rarity": "Uncommon"
+  },
+  "nosepass": {
+    "Rarity": "Uncommon"
+  },
+  "skitty": {
+    "Rarity": "Uncommon"
+  },
+  "delcatty": {
+    "Rarity": "Rare"
+  },
+  "sableye": {
+    "Rarity": "Rare"
+  },
+  "mawile": {
+    "Rarity": "Rare"
+  },
+  "aron": {
+    "Rarity": "Common"
+  },
+  "lairon": {
+    "Rarity": "Uncommon"
+  },
+  "aggron": {
+    "Rarity": "Super rare"
+  },
+  "meditite": {
+    "Rarity": "Common"
+  },
+  "medicham": {
+    "Rarity": "Rare"
+  },
+  "electrike": {
+    "Rarity": "Common"
+  },
+  "manectric": {
+    "Rarity": "Rare"
+  },
+  "plusle": {
+    "Rarity": "Rare"
+  },
+  "minun": {
+    "Rarity": "Rare"
+  },
+  "volbeat": {
+    "Rarity": "Uncommon"
+  },
+  "illumise": {
+    "Rarity": "Uncommon"
+  },
+  "roselia": {
+    "Rarity": "Rare"
+  },
+  "gulpin": {
+    "Rarity": "Common"
+  },
+  "swalot": {
+    "Rarity": "Rare"
+  },
+  "carvanha": {
+    "Rarity": "Uncommon"
+  },
+  "sharpedo": {
+    "Rarity": "Rare"
+  },
+  "wailmer": {
+    "Rarity": "Common"
+  },
+  "wailord": {
+    "Rarity": "Super rare"
+  },
+  "numel": {
+    "Rarity": "Common"
+  },
+  "camerupt": {
+    "Rarity": "Rare"
+  },
+  "torkoal": {
+    "Rarity": "Rare"
+  },
+  "spoink": {
+    "Rarity": "Common"
+  },
+  "grumpig": {
+    "Rarity": "Uncommon"
+  },
+  "spinda": {
+    "Rarity": "Uncommon"
+  },
+  "trapinch": {
+    "Rarity": "Uncommon"
+  },
+  "vibrava": {
+    "Rarity": "Rare"
+  },
+  "flygon": {
+    "Rarity": "Super rare"
+  },
+  "cacnea": {
+    "Rarity": "Common"
+  },
+  "cacturne": {
+    "Rarity": "Rare"
+  },
+  "swablu": {
+    "Rarity": "Common"
+  },
+  "altaria": {
+    "Rarity": "Rare"
+  },
+  "zangoose": {
+    "Rarity": "Rare"
+  },
+  "seviper": {
+    "Rarity": "Rare"
+  },
+  "lunatone": {
+    "Rarity": "Rare"
+  },
+  "solrock": {
+    "Rarity": "Rare"
+  },
+  "barboach": {
+    "Rarity": "Common"
+  },
+  "whiscash": {
+    "Rarity": "Uncommon"
+  },
+  "corphish": {
+    "Rarity": "Common"
+  },
+  "crawdaunt": {
+    "Rarity": "Uncommon"
+  },
+  "baltoy": {
+    "Rarity": "Common"
+  },
+  "claydol": {
+    "Rarity": "Uncommon"
+  },
+  "lileep": {
+    "Rarity": "Uncommon"
+  },
+  "cradily": {
+    "Rarity": "Super rare"
+  },
+  "anorith": {
+    "Rarity": "Uncommon"
+  },
+  "armaldo": {
+    "Rarity": "Super rare"
+  },
+  "feebas": {
+    "Rarity": "Uncommon"
+  },
+  "milotic": {
+    "Rarity": "Super rare"
+  },
+  "castform": {
+    "Rarity": "Rare"
+  },
+  "kecleon": {
+    "Rarity": "Rare"
+  },
+  "shuppet": {
+    "Rarity": "Common"
+  },
+  "banette": {
+    "Rarity": "Rare"
+  },
+  "duskull": {
+    "Rarity": "Common"
+  },
+  "dusclops": {
+    "Rarity": "Uncommon"
+  },
+  "tropius": {
+    "Rarity": "Rare"
+  },
+  "chimecho": {
+    "Rarity": "Rare"
+  },
+  "absol": {
+    "Rarity": "Super rare"
+  },
+  "wynaut": {
+    "Rarity": "Uncommon"
+  },
+  "snorunt": {
+    "Rarity": "Common"
+  },
+  "glalie": {
+    "Rarity": "Rare"
+  },
+  "spheal": {
+    "Rarity": "Common"
+  },
+  "sealeo": {
+    "Rarity": "Uncommon"
+  },
+  "walrein": {
+    "Rarity": "Super rare"
+  },
+  "clamperl": {
+    "Rarity": "Common"
+  },
+  "huntail": {
+    "Rarity": "Rare"
+  },
+  "gorebyss": {
+    "Rarity": "Rare"
+  },
+  "relicanth": {
+    "Rarity": "Rare"
+  },
+  "luvdisc": {
+    "Rarity": "Uncommon"
+  },
+  "bagon": {
+    "Rarity": "Uncommon"
+  },
+  "shelgon": {
+    "Rarity": "Rare"
+  },
+  "salamence": {
+    "Rarity": "Super rare"
+  },
+  "beldum": {
+    "Rarity": "Uncommon"
+  },
+  "metang": {
+    "Rarity": "Rare"
+  },
+  "metagross": {
+    "Rarity": "Super rare"
+  },
+  "regirock": {
+    "Rarity": "Legendary"
+  },
+  "regice": {
+    "Rarity": "Legendary"
+  },
+  "registeel": {
+    "Rarity": "Legendary"
+  },
+  "latias": {
+    "Rarity": "Legendary"
+  },
+  "latios": {
+    "Rarity": "Legendary"
+  },
+  "kyogre": {
+    "Rarity": "Legendary"
+  },
+  "groudon": {
+    "Rarity": "Legendary"
+  },
+  "rayquaza": {
+    "Rarity": "Legendary"
+  },
+  "jirachi": {
+    "Rarity": "Legendary"
+  },
+  "deoxys": {
+    "Rarity": "Legendary"
+  },
+  "turtwig": {
+    "Rarity": "Uncommon"
+  },
+  "grotle": {
+    "Rarity": "Rare"
+  },
+  "torterra": {
+    "Rarity": "Super rare"
+  },
+  "chimchar": {
+    "Rarity": "Uncommon"
+  },
+  "monferno": {
+    "Rarity": "Rare"
+  },
+  "infernape": {
+    "Rarity": "Super rare"
+  },
+  "piplup": {
+    "Rarity": "Uncommon"
+  },
+  "prinplup": {
+    "Rarity": "Rare"
+  },
+  "empoleon": {
+    "Rarity": "Super rare"
+  },
+  "starly": {
+    "Rarity": "Common"
+  },
+  "staravia": {
+    "Rarity": "Uncommon"
+  },
+  "staraptor": {
+    "Rarity": "Rare"
+  },
+  "bidoof": {
+    "Rarity": "Common"
+  },
+  "bibarel": {
+    "Rarity": "Uncommon"
+  },
+  "kricketot": {
+    "Rarity": "Common"
+  },
+  "kricketune": {
+    "Rarity": "Uncommon"
+  },
+  "shinx": {
+    "Rarity": "Uncommon"
+  },
+  "luxio": {
+    "Rarity": "Rare"
+  },
+  "luxray": {
+    "Rarity": "Super rare"
+  },
+  "budew": {
+    "Rarity": "Common"
+  },
+  "roserade": {
+    "Rarity": "Super rare"
+  },
+  "cranidos": {
+    "Rarity": "Uncommon"
+  },
+  "rampardos": {
+    "Rarity": "Super rare"
+  },
+  "shieldon": {
+    "Rarity": "Uncommon"
+  },
+  "bastiodon": {
+    "Rarity": "Super rare"
+  },
+  "burmy": {
+    "Rarity": "Common"
+  },
+  "wormadam": {
+    "Rarity": "Rare"
+  },
+  "mothim": {
+    "Rarity": "Rare"
+  },
+  "combee": {
+    "Rarity": "Uncommon"
+  },
+  "vespiquen": {
+    "Rarity": "Rare"
+  },
+  "pachirisu": {
+    "Rarity": "Uncommon"
+  },
+  "buizel": {
+    "Rarity": "Common"
+  },
+  "floatzel": {
+    "Rarity": "Rare"
+  },
+  "cherubi": {
+    "Rarity": "Common"
+  },
+  "cherrim": {
+    "Rarity": "Uncommon"
+  },
+  "shellos": {
+    "Rarity": "Uncommon"
+  },
+  "gastrodon": {
+    "Rarity": "Rare"
+  },
+  "ambipom": {
+    "Rarity": "Rare"
+  },
+  "drifloon": {
+    "Rarity": "Uncommon"
+  },
+  "drifblim": {
+    "Rarity": "Super rare"
+  },
+  "buneary": {
+    "Rarity": "Uncommon"
+  },
+  "lopunny": {
+    "Rarity": "Rare"
+  },
+  "mismagius": {
+    "Rarity": "Rare"
+  },
+  "honchkrow": {
+    "Rarity": "Rare"
+  },
+  "glameow": {
+    "Rarity": "Common"
+  },
+  "purugly": {
+    "Rarity": "Uncommon"
+  },
+  "chingling": {
+    "Rarity": "Rare"
+  },
+  "stunky": {
+    "Rarity": "Common"
+  },
+  "skuntank": {
+    "Rarity": "Rare"
+  },
+  "bronzor": {
+    "Rarity": "Uncommon"
+  },
+  "bronzong": {
+    "Rarity": "Rare"
+  },
+  "bonsly": {
+    "Rarity": "Rare"
+  },
+  "mimejr": {
+    "Rarity": "Rare"
+  },
+  "happiny": {
+    "Rarity": "Rare"
+  },
+  "chatot": {
+    "Rarity": "Rare"
+  },
+  "spiritomb": {
+    "Rarity": "Super rare"
+  },
+  "gible": {
+    "Rarity": "Uncommon"
+  },
+  "gabite": {
+    "Rarity": "Rare"
+  },
+  "garchomp": {
+    "Rarity": "Super rare"
+  },
+  "munchlax": {
+    "Rarity": "Rare"
+  },
+  "riolu": {
+    "Rarity": "Rare"
+  },
+  "lucario": {
+    "Rarity": "Super rare"
+  },
+  "hippopotas": {
+    "Rarity": "Common"
+  },
+  "hippowdon": {
+    "Rarity": "Rare"
+  },
+  "skorupi": {
+    "Rarity": "Common"
+  },
+  "drapion": {
+    "Rarity": "Rare"
+  },
+  "croagunk": {
+    "Rarity": "Common"
+  },
+  "toxicroak": {
+    "Rarity": "Rare"
+  },
+  "carnivine": {
+    "Rarity": "Rare"
+  },
+  "finneon": {
+    "Rarity": "Common"
+  },
+  "lumineon": {
+    "Rarity": "Rare"
+  },
+  "mantyke": {
+    "Rarity": "Rare"
+  },
+  "snover": {
+    "Rarity": "Common"
+  },
+  "abomasnow": {
+    "Rarity": "Rare"
+  },
+  "weavile": {
+    "Rarity": "Super rare"
+  },
+  "magnezone": {
+    "Rarity": "Super rare"
+  },
+  "lickilicky": {
+    "Rarity": "Super rare"
+  },
+  "rhyperior": {
+    "Rarity": "Super rare"
+  },
+  "tangrowth": {
+    "Rarity": "Super rare"
+  },
+  "electivire": {
+    "Rarity": "Super rare"
+  },
+  "magmortar": {
+    "Rarity": "Super rare"
+  },
+  "togekiss": {
+    "Rarity": "Super rare"
+  },
+  "yanmega": {
+    "Rarity": "Super rare"
+  },
+  "leafeon": {
+    "Rarity": "Super rare"
+  },
+  "glaceon": {
+    "Rarity": "Super rare"
+  },
+  "gliscor": {
+    "Rarity": "Super rare"
+  },
+  "mamoswine": {
+    "Rarity": "Super rare"
+  },
+  "porygon-Z": {
+    "Rarity": "Super rare"
+  },
+  "gallade": {
+    "Rarity": "Super rare"
+  },
+  "probopass": {
+    "Rarity": "Super rare"
+  },
+  "dusknoir": {
+    "Rarity": "Super rare"
+  },
+  "froslass": {
+    "Rarity": "Super rare"
+  },
+  "rotom": {
+    "Rarity": "Super rare"
+  },
+  "uxie": {
+    "Rarity": "Legendary"
+  },
+  "mesprit": {
+    "Rarity": "Legendary"
+  },
+  "azelf": {
+    "Rarity": "Legendary"
+  },
+  "dialga": {
+    "Rarity": "Legendary"
+  },
+  "palkia": {
+    "Rarity": "Legendary"
+  },
+  "heatran": {
+    "Rarity": "Legendary"
+  },
+  "regigigas": {
+    "Rarity": "Legendary"
+  },
+  "giratina": {
+    "Rarity": "Legendary"
+  },
+  "cresselia": {
+    "Rarity": "Legendary"
+  },
+  "phione": {
+    "Rarity": "Legendary"
+  },
+  "manaphy": {
+    "Rarity": "Legendary"
+  },
+  "darkrai": {
+    "Rarity": "Legendary"
+  },
+  "shaymin": {
+    "Rarity": "Legendary"
+  },
+  "arceus": {
+    "Rarity": "Legendary"
+  },
+  "victini": {
+    "Rarity": "Legendary"
+  },
+  "snivy": {
+    "Rarity": "Uncommon"
+  },
+  "servine": {
+    "Rarity": "Rare"
+  },
+  "serperior": {
+    "Rarity": "Super rare"
+  },
+  "tepig": {
+    "Rarity": "Uncommon"
+  },
+  "pignite": {
+    "Rarity": "Rare"
+  },
+  "emboar": {
+    "Rarity": "Super rare"
+  },
+  "oshawott": {
+    "Rarity": "Uncommon"
+  },
+  "dewott": {
+    "Rarity": "Rare"
+  },
+  "samurott": {
+    "Rarity": "Super rare"
+  },
+  "patrat": {
+    "Rarity": "Common"
+  },
+  "watchog": {
+    "Rarity": "Uncommon"
+  },
+  "lillipup": {
+    "Rarity": "Common"
+  },
+  "herdier": {
+    "Rarity": "Uncommon"
+  },
+  "stoutland": {
+    "Rarity": "Rare"
+  },
+  "purrloin": {
+    "Rarity": "Common"
+  },
+  "liepard": {
+    "Rarity": "Uncommon"
+  },
+  "pansage": {
+    "Rarity": "Uncommon"
+  },
+  "simisage": {
+    "Rarity": "Rare"
+  },
+  "pansear": {
+    "Rarity": "Uncommon"
+  },
+  "simisear": {
+    "Rarity": "Rare"
+  },
+  "panpour": {
+    "Rarity": "Uncommon"
+  },
+  "simipour": {
+    "Rarity": "Rare"
+  },
+  "munna": {
+    "Rarity": "Uncommon"
+  },
+  "musharna": {
+    "Rarity": "Rare"
+  },
+  "pidove": {
+    "Rarity": "Common"
+  },
+  "tranquill": {
+    "Rarity": "Uncommon"
+  },
+  "unfezant": {
+    "Rarity": "Rare"
+  },
+  "blitzle": {
+    "Rarity": "Uncommon"
+  },
+  "zebstrika": {
+    "Rarity": "Rare"
+  },
+  "roggenrola": {
+    "Rarity": "Uncommon"
+  },
+  "boldore": {
+    "Rarity": "Rare"
+  },
+  "gigalith": {
+    "Rarity": "Super rare"
+  },
+  "woobat": {
+    "Rarity": "Common"
+  },
+  "swoobat": {
+    "Rarity": "Rare"
+  },
+  "drilbur": {
+    "Rarity": "Uncommon"
+  },
+  "excadrill": {
+    "Rarity": "Super rare"
+  },
+  "audino": {
+    "Rarity": "Rare"
+  },
+  "timburr": {
+    "Rarity": "Uncommon"
+  },
+  "gurdurr": {
+    "Rarity": "Rare"
+  },
+  "conkeldurr": {
+    "Rarity": "Super rare"
+  },
+  "tympole": {
+    "Rarity": "Uncommon"
+  },
+  "palpitoad": {
+    "Rarity": "Rare"
+  },
+  "seismitoad": {
+    "Rarity": "Super rare"
+  },
+  "throh": {
+    "Rarity": "Rare"
+  },
+  "sawk": {
+    "Rarity": "Rare"
+  },
+  "sewaddle": {
+    "Rarity": "Common"
+  },
+  "swadloon": {
+    "Rarity": "Uncommon"
+  },
+  "leavanny": {
+    "Rarity": "Rare"
+  },
+  "venipede": {
+    "Rarity": "Common"
+  },
+  "whirlipede": {
+    "Rarity": "Uncommon"
+  },
+  "scolipede": {
+    "Rarity": "Rare"
+  },
+  "cottonee": {
+    "Rarity": "Uncommon"
+  },
+  "whimsicott": {
+    "Rarity": "Rare"
+  },
+  "petilil": {
+    "Rarity": "Uncommon"
+  },
+  "lilligant": {
+    "Rarity": "Rare"
+  },
+  "basculin": {
+    "Rarity": "Uncommon"
+  },
+  "sandile": {
+    "Rarity": "Uncommon"
+  },
+  "krokorok": {
+    "Rarity": "Rare"
+  },
+  "krookodile": {
+    "Rarity": "Super rare"
+  },
+  "darumaka": {
+    "Rarity": "Uncommon"
+  },
+  "darmanitan": {
+    "Rarity": "Super rare"
+  },
+  "maractus": {
+    "Rarity": "Rare"
+  },
+  "dwebble": {
+    "Rarity": "Uncommon"
+  },
+  "crustle": {
+    "Rarity": "Rare"
+  },
+  "scraggy": {
+    "Rarity": "Rare"
+  },
+  "scrafty": {
+    "Rarity": "Super rare"
+  },
+  "sigilyph": {
+    "Rarity": "Rare"
+  },
+  "yamask": {
+    "Rarity": "Uncommon"
+  },
+  "cofagrigus": {
+    "Rarity": "Super rare"
+  },
+  "tirtouga": {
+    "Rarity": "Uncommon"
+  },
+  "carracosta": {
+    "Rarity": "Super rare"
+  },
+  "archen": {
+    "Rarity": "Uncommon"
+  },
+  "archeops": {
+    "Rarity": "Super rare"
+  },
+  "trubbish": {
+    "Rarity": "Uncommon"
+  },
+  "garbodor": {
+    "Rarity": "Rare"
+  },
+  "zorua": {
+    "Rarity": "Rare"
+  },
+  "zoroark": {
+    "Rarity": "Super rare"
+  },
+  "minccino": {
+    "Rarity": "Common"
+  },
+  "cinccino": {
+    "Rarity": "Uncommon"
+  },
+  "gothita": {
+    "Rarity": "Uncommon"
+  },
+  "gothorita": {
+    "Rarity": "Rare"
+  },
+  "gothitelle": {
+    "Rarity": "Super rare"
+  },
+  "solosis": {
+    "Rarity": "Uncommon"
+  },
+  "duosion": {
+    "Rarity": "Rare"
+  },
+  "reuniclus": {
+    "Rarity": "Super rare"
+  },
+  "ducklett": {
+    "Rarity": "Common"
+  },
+  "swanna": {
+    "Rarity": "Uncommon"
+  },
+  "vanillite": {
+    "Rarity": "Uncommon"
+  },
+  "vanillish": {
+    "Rarity": "Rare"
+  },
+  "vanilluxe": {
+    "Rarity": "Super rare"
+  },
+  "deerling": {
+    "Rarity": "Common"
+  },
+  "sawsbuck": {
+    "Rarity": "Uncommon"
+  },
+  "emolga": {
+    "Rarity": "Rare"
+  },
+  "karrablast": {
+    "Rarity": "Uncommon"
+  },
+  "escavalier": {
+    "Rarity": "Super rare"
+  },
+  "foongus": {
+    "Rarity": "Common"
+  },
+  "amoonguss": {
+    "Rarity": "Rare"
+  },
+  "frillish": {
+    "Rarity": "Uncommon"
+  },
+  "jellicent": {
+    "Rarity": "Rare"
+  },
+  "alomomola": {
+    "Rarity": "Rare"
+  },
+  "joltik": {
+    "Rarity": "Common"
+  },
+  "galvantula": {
+    "Rarity": "Rare"
+  },
+  "ferroseed": {
+    "Rarity": "Rare"
+  },
+  "ferrothorn": {
+    "Rarity": "Super rare"
+  },
+  "klink": {
+    "Rarity": "Uncommon"
+  },
+  "klang": {
+    "Rarity": "Rare"
+  },
+  "klinklang": {
+    "Rarity": "Super rare"
+  },
+  "tynamo": {
+    "Rarity": "Uncommon"
+  },
+  "eelektrik": {
+    "Rarity": "Rare"
+  },
+  "eelektross": {
+    "Rarity": "Super rare"
+  },
+  "elgyem": {
+    "Rarity": "Uncommon"
+  },
+  "beheeyem": {
+    "Rarity": "Rare"
+  },
+  "litwick": {
+    "Rarity": "Uncommon"
+  },
+  "lampent": {
+    "Rarity": "Rare"
+  },
+  "chandelure": {
+    "Rarity": "Super rare"
+  },
+  "axew": {
+    "Rarity": "Uncommon"
+  },
+  "fraxure": {
+    "Rarity": "Rare"
+  },
+  "haxorus": {
+    "Rarity": "Super rare"
+  },
+  "cubchoo": {
+    "Rarity": "Common"
+  },
+  "beartic": {
+    "Rarity": "Rare"
+  },
+  "cryogonal": {
+    "Rarity": "Rare"
+  },
+  "shelmet": {
+    "Rarity": "Uncommon"
+  },
+  "accelgor": {
+    "Rarity": "Super rare"
+  },
+  "stunfisk": {
+    "Rarity": "Rare"
+  },
+  "mienfoo": {
+    "Rarity": "Uncommon"
+  },
+  "mienshao": {
+    "Rarity": "Rare"
+  },
+  "druddigon": {
+    "Rarity": "Rare"
+  },
+  "golett": {
+    "Rarity": "Rare"
+  },
+  "golurk": {
+    "Rarity": "Super rare"
+  },
+  "pawniard": {
+    "Rarity": "Rare"
+  },
+  "bisharp": {
+    "Rarity": "Super rare"
+  },
+  "bouffalant": {
+    "Rarity": "Rare"
+  },
+  "rufflet": {
+    "Rarity": "Uncommon"
+  },
+  "braviary": {
+    "Rarity": "Rare"
+  },
+  "vullaby": {
+    "Rarity": "Uncommon"
+  },
+  "mandibuzz": {
+    "Rarity": "Rare"
+  },
+  "heatmor": {
+    "Rarity": "Rare"
+  },
+  "durant": {
+    "Rarity": "Rare"
+  },
+  "deino": {
+    "Rarity": "Uncommon"
+  },
+  "zweilous": {
+    "Rarity": "Rare"
+  },
+  "hydreigon": {
+    "Rarity": "Super rare"
+  },
+  "larvesta": {
+    "Rarity": "Rare"
+  },
+  "volcarona": {
+    "Rarity": "Super rare"
+  },
+  "cobalion": {
+    "Rarity": "Legendary"
+  },
+  "terrakion": {
+    "Rarity": "Legendary"
+  },
+  "virizion": {
+    "Rarity": "Legendary"
+  },
+  "tornadus": {
+    "Rarity": "Legendary"
+  },
+  "thundurus": {
+    "Rarity": "Legendary"
+  },
+  "reshiram": {
+    "Rarity": "Legendary"
+  },
+  "zekrom": {
+    "Rarity": "Legendary"
+  },
+  "landorus": {
+    "Rarity": "Legendary"
+  },
+  "kyurem": {
+    "Rarity": "Legendary"
+  },
+  "keldeo": {
+    "Rarity": "Legendary"
+  },
+  "meloetta": {
+    "Rarity": "Legendary"
+  },
+  "genesect": {
+    "Rarity": "Legendary"
+  },
+  "chespin": {
+    "Rarity": "Uncommon"
+  },
+  "quilladin": {
+    "Rarity": "Rare"
+  },
+  "chesnaught": {
+    "Rarity": "Super rare"
+  },
+  "fennekin": {
+    "Rarity": "Uncommon"
+  },
+  "braixen": {
+    "Rarity": "Rare"
+  },
+  "delphox": {
+    "Rarity": "Super rare"
+  },
+  "froakie": {
+    "Rarity": "Uncommon"
+  },
+  "frogadier": {
+    "Rarity": "Rare"
+  },
+  "greninja": {
+    "Rarity": "Super rare"
+  },
+  "bunnelby": {
+    "Rarity": "Common"
+  },
+  "diggersby": {
+    "Rarity": "Uncommon"
+  },
+  "fletchling": {
+    "Rarity": "Common"
+  },
+  "fletchinder": {
+    "Rarity": "Uncommon"
+  },
+  "talonflame": {
+    "Rarity": "Rare"
+  },
+  "scatterbug": {
+    "Rarity": "Common"
+  },
+  "spewpa": {
+    "Rarity": "Uncommon"
+  },
+  "vivillon": {
+    "Rarity": "Rare"
+  },
+  "litleo": {
+    "Rarity": "Uncommon"
+  },
+  "pyroar": {
+    "Rarity": "Rare"
+  },
+  "flabebe": {
+    "Rarity": "Common"
+  },
+  "floette": {
+    "Rarity": "Uncommon"
+  },
+  "florges": {
+    "Rarity": "Super rare"
+  },
+  "skiddo": {
+    "Rarity": "Uncommon"
+  },
+  "gogoat": {
+    "Rarity": "Rare"
+  },
+  "pancham": {
+    "Rarity": "Rare"
+  },
+  "pangoro": {
+    "Rarity": "Super rare"
+  },
+  "furfrou": {
+    "Rarity": "Rare"
+  },
+  "espurr": {
+    "Rarity": "Common"
+  },
+  "meowstic": {
+    "Rarity": "Uncommon"
+  },
+  "honedge": {
+    "Rarity": "Uncommon"
+  },
+  "doublade": {
+    "Rarity": "Rare"
+  },
+  "aegislash": {
+    "Rarity": "Super rare"
+  },
+  "spritzee": {
+    "Rarity": "Rare"
+  },
+  "aromatisse": {
+    "Rarity": "Super rare"
+  },
+  "swirlix": {
+    "Rarity": "Rare"
+  },
+  "slurpuff": {
+    "Rarity": "Super rare"
+  },
+  "inkay": {
+    "Rarity": "Uncommon"
+  },
+  "malamar": {
+    "Rarity": "Rare"
+  },
+  "binacle": {
+    "Rarity": "Uncommon"
+  },
+  "barbaracle": {
+    "Rarity": "Rare"
+  },
+  "skrelp": {
+    "Rarity": "Rare"
+  },
+  "dragalge": {
+    "Rarity": "Super rare"
+  },
+  "clauncher": {
+    "Rarity": "Uncommon"
+  },
+  "clawitzer": {
+    "Rarity": "Rare"
+  },
+  "helioptile": {
+    "Rarity": "Uncommon"
+  },
+  "heliolisk": {
+    "Rarity": "Rare"
+  },
+  "tyrunt": {
+    "Rarity": "Uncommon"
+  },
+  "tyrantrum": {
+    "Rarity": "Super rare"
+  },
+  "amaura": {
+    "Rarity": "Uncommon"
+  },
+  "aurorus": {
+    "Rarity": "Super rare"
+  },
+  "sylveon": {
+    "Rarity": "Super rare"
+  },
+  "hawlucha": {
+    "Rarity": "Super rare"
+  },
+  "dedenne": {
+    "Rarity": "Uncommon"
+  },
+  "carbink": {
+    "Rarity": "Super rare"
+  },
+  "goomy": {
+    "Rarity": "Uncommon"
+  },
+  "sliggoo": {
+    "Rarity": "Rare"
+  },
+  "goodra": {
+    "Rarity": "Super rare"
+  },
+  "klefki": {
+    "Rarity": "Rare"
+  },
+  "phantump": {
+    "Rarity": "Uncommon"
+  },
+  "trevenant": {
+    "Rarity": "Rare"
+  },
+  "pumpkaboo": {
+    "Rarity": "Uncommon"
+  },
+  "gourgeist": {
+    "Rarity": "Rare"
+  },
+  "bergmite": {
+    "Rarity": "Uncommon"
+  },
+  "avalugg": {
+    "Rarity": "Rare"
+  },
+  "noibat": {
+    "Rarity": "Rare"
+  },
+  "noivern": {
+    "Rarity": "Super rare"
+  },
+  "xerneas": {
+    "Rarity": "Legendary"
+  },
+  "yveltal": {
+    "Rarity": "Legendary"
+  },
+  "zygarde": {
+    "Rarity": "Legendary"
+  },
+  "diancie": {
+    "Rarity": "Legendary"
+  },
+  "hoopa": {
+    "Rarity": "Legendary"
+  },
+  "volcanion": {
+    "Rarity": "Legendary"
+  },
+  "rowlet": {
+    "Rarity": "Uncommon"
+  },
+  "dartrix": {
+    "Rarity": "Rare"
+  },
+  "decidueye": {
+    "Rarity": "Super rare"
+  },
+  "litten": {
+    "Rarity": "Uncommon"
+  },
+  "torracat": {
+    "Rarity": "Rare"
+  },
+  "incineroar": {
+    "Rarity": "Super rare"
+  },
+  "popplio": {
+    "Rarity": "Uncommon"
+  },
+  "brionne": {
+    "Rarity": "Rare"
+  },
+  "primarina": {
+    "Rarity": "Super rare"
+  },
+  "pikipek": {
+    "Rarity": "Common"
+  },
+  "trumbeak": {
+    "Rarity": "Uncommon"
+  },
+  "toucannon": {
+    "Rarity": "Rare"
+  },
+  "yungoos": {
+    "Rarity": "Common"
+  },
+  "gumshoos": {
+    "Rarity": "Uncommon"
+  },
+  "grubbin": {
+    "Rarity": "Common"
+  },
+  "charjabug": {
+    "Rarity": "Uncommon"
+  },
+  "vikavolt": {
+    "Rarity": "Rare"
+  },
+  "crabrawler": {
+    "Rarity": "Rare"
+  },
+  "crabominable": {
+    "Rarity": "Super rare"
+  },
+  "oricorio": {
+    "Rarity": "Rare"
+  },
+  "cutiefly": {
+    "Rarity": "Common"
+  },
+  "ribombee": {
+    "Rarity": "Rare"
+  },
+  "rockruff": {
+    "Rarity": "Rare"
+  },
+  "lycanroc": {
+    "Rarity": "Super rare"
+  },
+  "wishiwashi": {
+    "Rarity": "Rare"
+  },
+  "mareanie": {
+    "Rarity": "Rare"
+  },
+  "toxapex": {
+    "Rarity": "Super rare"
+  },
+  "mudbray": {
+    "Rarity": "Rare"
+  },
+  "mudsdale": {
+    "Rarity": "Super rare"
+  },
+  "dewpider": {
+    "Rarity": "Uncommon"
+  },
+  "araquanid": {
+    "Rarity": "Rare"
+  },
+  "fomantis": {
+    "Rarity": "Common"
+  },
+  "lurantis": {
+    "Rarity": "Rare"
+  },
+  "morelull": {
+    "Rarity": "Common"
+  },
+  "shiinotic": {
+    "Rarity": "Rare"
+  },
+  "salandit": {
+    "Rarity": "Uncommon"
+  },
+  "salazzle": {
+    "Rarity": "Super rare"
+  },
+  "stufful": {
+    "Rarity": "Uncommon"
+  },
+  "bewear": {
+    "Rarity": "Rare"
+  },
+  "bounsweet": {
+    "Rarity": "Common"
+  },
+  "steenee": {
+    "Rarity": "Uncommon"
+  },
+  "tsareena": {
+    "Rarity": "Rare"
+  },
+  "comfey": {
+    "Rarity": "Rare"
+  },
+  "oranguru": {
+    "Rarity": "Super rare"
+  },
+  "passimian": {
+    "Rarity": "Super rare"
+  },
+  "wimpod": {
+    "Rarity": "Rare"
+  },
+  "golisopod": {
+    "Rarity": "Super rare"
+  },
+  "sandygast": {
+    "Rarity": "Uncommon"
+  },
+  "palossand": {
+    "Rarity": "Rare"
+  },
+  "pyukumuku": {
+    "Rarity": "Rare"
+  },
+  "type-null": {
+    "Rarity": "Rare"
+  },
+  "silvally": {
+    "Rarity": "Super rare"
+  },
+  "minior": {
+    "Rarity": "Rare"
+  },
+  "komala": {
+    "Rarity": "Uncommon"
+  },
+  "turtonator": {
+    "Rarity": "Rare"
+  },
+  "togedemaru": {
+    "Rarity": "Uncommon"
+  },
+  "mimikyu": {
+    "Rarity": "Super rare"
+  },
+  "bruxish": {
+    "Rarity": "Uncommon"
+  },
+  "drampa": {
+    "Rarity": "Rare"
+  },
+  "dhelmise": {
+    "Rarity": "Super rare"
+  },
+  "jangmo-o": {
+    "Rarity": "Uncommon"
+  },
+  "hakamo-o": {
+    "Rarity": "Rare"
+  },
+  "kommo-o": {
+    "Rarity": "Super rare"
+  },
+  "tapu-koko": {
+    "Rarity": "Legendary"
+  },
+  "tapu-lele": {
+    "Rarity": "Legendary"
+  },
+  "tapu-bulu": {
+    "Rarity": "Legendary"
+  },
+  "tapu-fini": {
+    "Rarity": "Legendary"
+  },
+  "cosmog": {
+    "Rarity": "Legendary"
+  },
+  "cosmoem": {
+    "Rarity": "Legendary"
+  },
+  "solgaleo": {
+    "Rarity": "Legendary"
+  },
+  "lunala": {
+    "Rarity": "Legendary"
+  },
+  "nihilego": {
+    "Rarity": "Legendary"
+  },
+  "buzzwole": {
+    "Rarity": "Legendary"
+  },
+  "pheromosa": {
+    "Rarity": "Legendary"
+  },
+  "xurkitree": {
+    "Rarity": "Legendary"
+  },
+  "celesteela": {
+    "Rarity": "Legendary"
+  },
+  "kartana": {
+    "Rarity": "Legendary"
+  },
+  "guzzlord": {
+    "Rarity": "Legendary"
+  },
+  "necrozma": {
+    "Rarity": "Legendary"
+  },
+  "magearna": {
+    "Rarity": "Legendary"
+  },
+  "marshadow": {
+    "Rarity": "Legendary"
+  },
+  "poipole": {
+    "Rarity": "Legendary"
+  },
+  "naganadel": {
+    "Rarity": "Legendary"
+  },
+  "stakataka": {
+    "Rarity": "Legendary"
+  },
+  "blacephalon": {
+    "Rarity": "Legendary"
+  },
+  "zeraora": {
+    "Rarity": "Legendary"
+  },
+  "meltan": {
+    "Rarity": "Legendary"
+  },
+  "melmetal": {
+    "Rarity": "Legendary"
+  },
+  "grookey": {
+    "Rarity": "Uncommon"
+  },
+  "thwackey": {
+    "Rarity": "Rare"
+  },
+  "rillaboom": {
+    "Rarity": "Super rare"
+  },
+  "scorbunny": {
+    "Rarity": "Uncommon"
+  },
+  "raboot": {
+    "Rarity": "Rare"
+  },
+  "cinderace": {
+    "Rarity": "Super rare"
+  },
+  "sobble": {
+    "Rarity": "Uncommon"
+  },
+  "drizzile": {
+    "Rarity": "Rare"
+  },
+  "inteleon": {
+    "Rarity": "Super rare"
+  },
+  "skwovet": {
+    "Rarity": "Common"
+  },
+  "greedent": {
+    "Rarity": "Uncommon"
+  },
+  "rookidee": {
+    "Rarity": "Common"
+  },
+  "corvisquire": {
+    "Rarity": "Uncommon"
+  },
+  "corviknight": {
+    "Rarity": "Super rare"
+  },
+  "blipbug": {
+    "Rarity": "Common"
+  },
+  "dottler": {
+    "Rarity": "Uncommon"
+  },
+  "orbeetle": {
+    "Rarity": "Super rare"
+  },
+  "nickit": {
+    "Rarity": "Rare"
+  },
+  "thievul": {
+    "Rarity": "Super rare"
+  },
+  "gossifleur": {
+    "Rarity": "Uncommon"
+  },
+  "eldegoss": {
+    "Rarity": "Rare"
+  },
+  "wooloo": {
+    "Rarity": "Uncommon"
+  },
+  "dubwool": {
+    "Rarity": "Super rare"
+  },
+  "chewtle": {
+    "Rarity": "Uncommon"
+  },
+  "drednaw": {
+    "Rarity": "Super rare"
+  },
+  "yamper": {
+    "Rarity": "Rare"
+  },
+  "boltund": {
+    "Rarity": "Super rare"
+  },
+  "rolycoly": {
+    "Rarity": "Common"
+  },
+  "carkol": {
+    "Rarity": "Rare"
+  },
+  "coalossal": {
+    "Rarity": "Super rare"
+  },
+  "applin": {
+    "Rarity": "Common"
+  },
+  "flapple": {
+    "Rarity": "Super rare"
+  },
+  "appletun": {
+    "Rarity": "Super rare"
+  },
+  "silicobra": {
+    "Rarity": "Uncommon"
+  },
+  "sandaconda": {
+    "Rarity": "Super rare"
+  },
+  "cramorant": {
+    "Rarity": "Rare"
+  },
+  "arrokuda": {
+    "Rarity": "Common"
+  },
+  "barraskewda": {
+    "Rarity": "Rare"
+  },
+  "toxel": {
+    "Rarity": "Rare"
+  },
+  "toxtricity": {
+    "Rarity": "Super rare"
+  },
+  "sizzlipede": {
+    "Rarity": "Common"
+  },
+  "centiskorch": {
+    "Rarity": "Super rare"
+  },
+  "clobbopus": {
+    "Rarity": "Uncommon"
+  },
+  "grapploct": {
+    "Rarity": "Rare"
+  },
+  "sinistea": {
+    "Rarity": "Uncommon"
+  },
+  "polteageist": {
+    "Rarity": "Super rare"
+  },
+  "hatenna": {
+    "Rarity": "Common"
+  },
+  "hattrem": {
+    "Rarity": "Rare"
+  },
+  "hatterene": {
+    "Rarity": "Super rare"
+  },
+  "impidimp": {
+    "Rarity": "Common"
+  },
+  "morgrem": {
+    "Rarity": "Rare"
+  },
+  "grimmsnarl": {
+    "Rarity": "Super rare"
+  },
+  "obstagoon": {
+    "Rarity": "Super rare"
+  },
+  "perrserker": {
+    "Rarity": "Rare"
+  },
+  "cursola": {
+    "Rarity": "Super rare"
+  },
+  "sirfetchd": {
+    "Rarity": "Super rare"
+  },
+  "mr. rime": {
+    "Rarity": "Super rare"
+  },
+  "runerigus": {
+    "Rarity": "Rare"
+  },
+  "milcery": {
+    "Rarity": "Uncommon"
+  },
+  "alcremie": {
+    "Rarity": "Super rare"
+  },
+  "falinks": {
+    "Rarity": "Rare"
+  },
+  "pincurchin": {
+    "Rarity": "Rare"
+  },
+  "snom": {
+    "Rarity": "Common"
+  },
+  "frosmoth": {
+    "Rarity": "Rare"
+  },
+  "stonjourner": {
+    "Rarity": "Super rare"
+  },
+  "eiscue": {
+    "Rarity": "Super rare"
+  },
+  "indeedee": {
+    "Rarity": "Super rare"
+  },
+  "morpeko": {
+    "Rarity": "Rare"
+  },
+  "cufant": {
+    "Rarity": "Uncommon"
+  },
+  "copperajah": {
+    "Rarity": "Super rare"
+  },
+  "dracozolt": {
+    "Rarity": "Super rare"
+  },
+  "arctozolt": {
+    "Rarity": "Super rare"
+  },
+  "dracovish": {
+    "Rarity": "Super rare"
+  },
+  "arctovish": {
+    "Rarity": "Super rare"
+  },
+  "duraludon": {
+    "Rarity": "Super rare"
+  },
+  "dreepy": {
+    "Rarity": "Common"
+  },
+  "drakloak": {
+    "Rarity": "Rare"
+  },
+  "dragapult": {
+    "Rarity": "Super rare"
+  },
+  "zacian": {
+    "Rarity": "Legendary"
+  },
+  "zamazenta": {
+    "Rarity": "Legendary"
+  },
+  "eternatus": {
+    "Rarity": "Legendary"
+  },
+  "kubfu": {
+    "Rarity": "Legendary"
+  },
+  "urshifu": {
+    "Rarity": "Legendary"
+  },
+  "zarude": {
+    "Rarity": "Legendary"
+  },
+  "regieleki": {
+    "Rarity": "Legendary"
+  },
+  "regidrago": {
+    "Rarity": "Legendary"
+  },
+  "glastrier": {
+    "Rarity": "Legendary"
+  },
+  "spectrier": {
+    "Rarity": "Legendary"
+  },
+  "calyrex": {
+    "Rarity": "Legendary"
+  },
+  "wyrdeer": {
+    "Rarity": "Super rare"
+  },
+  "kleavor": {
+    "Rarity": "Super rare"
+  },
+  "ursaluna": {
+    "Rarity": "Super rare"
+  },
+  "basculegion": {
+    "Rarity": "Super rare"
+  },
+  "sprigatito": {
+    "Rarity": "Uncommon"
+  },
+  "floragato": {
+    "Rarity": "Rare"
+  },
+  "meowscarada": {
+    "Rarity": "Super rare"
+  },
+  "fuecoco": {
+    "Rarity": "Uncommon"
+  },
+  "crocalor": {
+    "Rarity": "Rare"
+  },
+  "skeledirge": {
+    "Rarity": "Super rare"
+  },
+  "quaxly": {
+    "Rarity": "Uncommon"
+  },
+  "quaxwell": {
+    "Rarity": "Rare"
+  },
+  "quaquaval": {
+    "Rarity": "Super rare"
+  },
+  "lechonk": {
+    "Rarity": "Uncommon"
+  },
+  "oinkologne": {
+    "Rarity": "Super rare"
+  },
+  "necrozma-ultra": {
+    "Rarity": "Legendary"
+  },
+  "arceus-bug": {
+    "Rarity": "Legendary"
+  },
+  "golden kyurem-black": {
+    "Rarity": "Golden"
+  },
+  "golden kyurem-white": {
+    "Rarity": "Golden"
+  },
+  "golden bulbasaur": {
+    "Rarity": "Golden"
+  },
+  "golden ivysaur": {
+    "Rarity": "Golden"
+  },
+  "golden venusaur": {
+    "Rarity": "Golden"
+  },
+  "golden charmander": {
+    "Rarity": "Golden"
+  },
+  "golden charmeleon": {
+    "Rarity": "Golden"
+  },
+  "golden charizard": {
+    "Rarity": "Golden"
+  },
+  "golden squirtle": {
+    "Rarity": "Golden"
+  },
+  "golden wartortle": {
+    "Rarity": "Golden"
+  },
+  "golden blastoise": {
+    "Rarity": "Golden"
+  },
+  "golden sandshrew": {
+    "Rarity": "Golden"
+  },
+  "golden sandslash": {
+    "Rarity": "Golden"
+  },
+  "golden oddish": {
+    "Rarity": "Golden"
+  },
+  "golden gloom": {
+    "Rarity": "Golden"
+  },
+  "golden vileplume": {
+    "Rarity": "Golden"
+  },
+  "golden meowth": {
+    "Rarity": "Golden"
+  },
+  "golden persian": {
+    "Rarity": "Golden"
+  },
+  "golden growlithe": {
+    "Rarity": "Golden"
+  },
+  "golden arcanine": {
+    "Rarity": "Golden"
+  },
+  "golden poliwag": {
+    "Rarity": "Golden"
+  },
+  "golden poliwhirl": {
+    "Rarity": "Golden"
+  },
+  "golden poliwrath": {
+    "Rarity": "Golden"
+  },
+  "golden machop": {
+    "Rarity": "Golden"
+  },
+  "golden machoke": {
+    "Rarity": "Golden"
+  },
+  "golden machamp": {
+    "Rarity": "Golden"
+  },
+  "golden tentacool": {
+    "Rarity": "Golden"
+  },
+  "golden tentacruel": {
+    "Rarity": "Golden"
+  },
+  "golden slowpoke": {
+    "Rarity": "Golden"
+  },
+  "golden slowbro": {
+    "Rarity": "Golden"
+  },
+  "golden gastly": {
+    "Rarity": "Golden"
+  },
+  "golden haunter": {
+    "Rarity": "Golden"
+  },
+  "golden gengar": {
+    "Rarity": "Golden"
+  },
+  "golden hitmonlee": {
+    "Rarity": "Golden"
+  },
+  "golden hitmonchan": {
+    "Rarity": "Golden"
+  },
+  "golden chansey": {
+    "Rarity": "Golden"
+  },
+  "golden scyther": {
+    "Rarity": "Golden"
+  },
+  "golden electabuzz": {
+    "Rarity": "Golden"
+  },
+  "golden pinsir": {
+    "Rarity": "Golden"
+  },
+  "golden magikarp": {
+    "Rarity": "Golden"
+  },
+  "golden gyarados": {
+    "Rarity": "Golden"
+  },
+  "golden lapras": {
+    "Rarity": "Golden"
+  },
+  "golden ditto": {
+    "Rarity": "Golden"
+  },
+  "golden eevee": {
+    "Rarity": "Golden"
+  },
+  "golden vaporeon": {
+    "Rarity": "Golden"
+  },
+  "golden jolteon": {
+    "Rarity": "Golden"
+  },
+  "golden flareon": {
+    "Rarity": "Golden"
+  },
+  "golden porygon": {
+    "Rarity": "Golden"
+  },
+  "golden kabuto": {
+    "Rarity": "Golden"
+  },
+  "golden kabutops": {
+    "Rarity": "Golden"
+  },
+  "golden snorlax": {
+    "Rarity": "Golden"
+  },
+  "golden articuno": {
+    "Rarity": "Golden"
+  },
+  "golden zapdos": {
+    "Rarity": "Golden"
+  },
+  "golden moltres": {
+    "Rarity": "Golden"
+  },
+  "golden dratini": {
+    "Rarity": "Golden"
+  },
+  "golden dragonair": {
+    "Rarity": "Golden"
+  },
+  "golden dragonite": {
+    "Rarity": "Golden"
+  },
+  "golden mewtwo": {
+    "Rarity": "Golden"
+  },
+  "golden mew": {
+    "Rarity": "Golden"
+  },
+  "golden chikorita": {
+    "Rarity": "Golden"
+  },
+  "golden bayleef": {
+    "Rarity": "Golden"
+  },
+  "golden meganium": {
+    "Rarity": "Golden"
+  },
+  "golden totodile": {
+    "Rarity": "Golden"
+  },
+  "golden croconaw": {
+    "Rarity": "Golden"
+  },
+  "golden feraligatr": {
+    "Rarity": "Golden"
+  },
+  "golden togepi": {
+    "Rarity": "Golden"
+  },
+  "golden togetic": {
+    "Rarity": "Golden"
+  },
+  "golden natu": {
+    "Rarity": "Golden"
+  },
+  "golden xatu": {
+    "Rarity": "Golden"
+  },
+  "golden mareep": {
+    "Rarity": "Golden"
+  },
+  "golden flaaffy": {
+    "Rarity": "Golden"
+  },
+  "golden ampharos": {
+    "Rarity": "Golden"
+  },
+  "golden bellossom": {
+    "Rarity": "Golden"
+  },
+  "golden marill": {
+    "Rarity": "Golden"
+  },
+  "golden azumarill": {
+    "Rarity": "Golden"
+  },
+  "golden sudowoodo": {
+    "Rarity": "Golden"
+  },
+  "golden politoed": {
+    "Rarity": "Golden"
+  },
+  "golden wooper": {
+    "Rarity": "Golden"
+  },
+  "golden quagsire": {
+    "Rarity": "Golden"
+  },
+  "golden espeon": {
+    "Rarity": "Golden"
+  },
+  "golden umbreon": {
+    "Rarity": "Golden"
+  },
+  "golden slowking": {
+    "Rarity": "Golden"
+  },
+  "golden misdreavus": {
+    "Rarity": "Golden"
+  },
+  "golden unown": {
+    "Rarity": "Golden"
+  },
+  "golden wobbuffet": {
+    "Rarity": "Golden"
+  },
+  "golden scizor": {
+    "Rarity": "Golden"
+  },
+  "golden shuckle": {
+    "Rarity": "Golden"
+  },
+  "golden heracross": {
+    "Rarity": "Golden"
+  },
+  "golden sneasel": {
+    "Rarity": "Golden"
+  },
+  "golden delibird": {
+    "Rarity": "Golden"
+  },
+  "golden houndour": {
+    "Rarity": "Golden"
+  },
+  "golden houndoom": {
+    "Rarity": "Golden"
+  },
+  "golden porygon2": {
+    "Rarity": "Golden"
+  },
+  "golden tyrogue": {
+    "Rarity": "Golden"
+  },
+  "golden hitmontop": {
+    "Rarity": "Golden"
+  },
+  "golden elekid": {
+    "Rarity": "Golden"
+  },
+  "golden blissey": {
+    "Rarity": "Golden"
+  },
+  "golden entei": {
+    "Rarity": "Golden"
+  },
+  "golden larvitar": {
+    "Rarity": "Golden"
+  },
+  "golden pupitar": {
+    "Rarity": "Golden"
+  },
+  "golden tyranitar": {
+    "Rarity": "Golden"
+  },
+  "golden lugia": {
+    "Rarity": "Golden"
+  },
+  "golden ho-oh": {
+    "Rarity": "Golden"
+  },
+  "golden celebi": {
+    "Rarity": "Golden"
+  },
+  "golden treecko": {
+    "Rarity": "Golden"
+  },
+  "golden grovyle": {
+    "Rarity": "Golden"
+  },
+  "golden sceptile": {
+    "Rarity": "Golden"
+  },
+  "golden mudkip": {
+    "Rarity": "Golden"
+  },
+  "golden marshtomp": {
+    "Rarity": "Golden"
+  },
+  "golden swampert": {
+    "Rarity": "Golden"
+  },
+  "golden poochyena": {
+    "Rarity": "Golden"
+  },
+  "golden mightyena": {
+    "Rarity": "Golden"
+  },
+  "golden lotad": {
+    "Rarity": "Golden"
+  },
+  "golden lombre": {
+    "Rarity": "Golden"
+  },
+  "golden ludicolo": {
+    "Rarity": "Golden"
+  },
+  "golden ralts": {
+    "Rarity": "Golden"
+  },
+  "golden kirlia": {
+    "Rarity": "Golden"
+  },
+  "golden gardevoir": {
+    "Rarity": "Golden"
+  },
+  "golden shroomish": {
+    "Rarity": "Golden"
+  },
+  "golden breloom": {
+    "Rarity": "Golden"
+  },
+  "golden slakoth": {
+    "Rarity": "Golden"
+  },
+  "golden vigoroth": {
+    "Rarity": "Golden"
+  },
+  "golden slaking": {
+    "Rarity": "Golden"
+  },
+  "golden azurill": {
+    "Rarity": "Golden"
+  },
+  "golden aron": {
+    "Rarity": "Golden"
+  },
+  "golden lairon": {
+    "Rarity": "Golden"
+  },
+  "golden aggron": {
+    "Rarity": "Golden"
+  },
+  "golden wailmer": {
+    "Rarity": "Golden"
+  },
+  "golden wailord": {
+    "Rarity": "Golden"
+  },
+  "golden trapinch": {
+    "Rarity": "Golden"
+  },
+  "golden vibrava": {
+    "Rarity": "Golden"
+  },
+  "golden flygon": {
+    "Rarity": "Golden"
+  },
+  "golden feebas": {
+    "Rarity": "Golden"
+  },
+  "golden milotic": {
+    "Rarity": "Golden"
+  },
+  "golden duskull": {
+    "Rarity": "Golden"
+  },
+  "golden dusclops": {
+    "Rarity": "Golden"
+  },
+  "golden absol": {
+    "Rarity": "Golden"
+  },
+  "golden wynaut": {
+    "Rarity": "Golden"
+  },
+  "golden snorunt": {
+    "Rarity": "Golden"
+  },
+  "golden glalie": {
+    "Rarity": "Golden"
+  },
+  "golden bagon": {
+    "Rarity": "Golden"
+  },
+  "golden shelgon": {
+    "Rarity": "Golden"
+  },
+  "golden salamence": {
+    "Rarity": "Golden"
+  },
+  "golden beldum": {
+    "Rarity": "Golden"
+  },
+  "golden metang": {
+    "Rarity": "Golden"
+  },
+  "golden metagross": {
+    "Rarity": "Golden"
+  },
+  "golden regice": {
+    "Rarity": "Golden"
+  },
+  "golden latias": {
+    "Rarity": "Golden"
+  },
+  "golden latios": {
+    "Rarity": "Golden"
+  },
+  "golden kyogre": {
+    "Rarity": "Golden"
+  },
+  "golden groudon": {
+    "Rarity": "Golden"
+  },
+  "golden jirachi": {
+    "Rarity": "Golden"
+  },
+  "golden deoxys": {
+    "Rarity": "Golden"
+  },
+  "golden turtwig": {
+    "Rarity": "Golden"
+  },
+  "golden grotle": {
+    "Rarity": "Golden"
+  },
+  "golden torterra": {
+    "Rarity": "Golden"
+  },
+  "golden bidoof": {
+    "Rarity": "Golden"
+  },
+  "golden bibarel": {
+    "Rarity": "Golden"
+  },
+  "golden shinx": {
+    "Rarity": "Golden"
+  },
+  "golden luxio": {
+    "Rarity": "Golden"
+  },
+  "golden luxray": {
+    "Rarity": "Golden"
+  },
+  "golden pachirisu": {
+    "Rarity": "Golden"
+  },
+  "golden drifloon": {
+    "Rarity": "Golden"
+  },
+  "golden drifblim": {
+    "Rarity": "Golden"
+  },
+  "golden buneary": {
+    "Rarity": "Golden"
+  },
+  "golden lopunny": {
+    "Rarity": "Golden"
+  },
+  "golden mismagius": {
+    "Rarity": "Golden"
+  },
+  "golden bonsly": {
+    "Rarity": "Golden"
+  },
+  "golden chatot": {
+    "Rarity": "Golden"
+  },
+  "golden spiritomb": {
+    "Rarity": "Golden"
+  },
+  "golden gible": {
+    "Rarity": "Golden"
+  },
+  "golden gabite": {
+    "Rarity": "Golden"
+  },
+  "golden garchomp": {
+    "Rarity": "Golden"
+  },
+  "golden munchlax": {
+    "Rarity": "Golden"
+  },
+  "golden riolu": {
+    "Rarity": "Golden"
+  },
+  "golden lucario": {
+    "Rarity": "Golden"
+  },
+  "golden snover": {
+    "Rarity": "Golden"
+  },
+  "golden abomasnow": {
+    "Rarity": "Golden"
+  },
+  "golden weavile": {
+    "Rarity": "Golden"
+  },
+  "golden electivire": {
+    "Rarity": "Golden"
+  },
+  "golden togekiss": {
+    "Rarity": "Golden"
+  },
+  "golden leafeon": {
+    "Rarity": "Golden"
+  },
+  "golden glaceon": {
+    "Rarity": "Golden"
+  },
+  "golden porygon-z": {
+    "Rarity": "Golden"
+  },
+  "golden gallade": {
+    "Rarity": "Golden"
+  },
+  "golden dusknoir": {
+    "Rarity": "Golden"
+  },
+  "golden froslass": {
+    "Rarity": "Golden"
+  },
+  "golden rotom": {
+    "Rarity": "Golden"
+  },
+  "golden dialga": {
+    "Rarity": "Golden"
+  },
+  "golden palkia": {
+    "Rarity": "Golden"
+  },
+  "golden giratina": {
+    "Rarity": "Golden"
+  },
+  "golden phione": {
+    "Rarity": "Golden"
+  },
+  "golden manaphy": {
+    "Rarity": "Golden"
+  },
+  "golden darkrai": {
+    "Rarity": "Golden"
+  },
+  "golden shaymin": {
+    "Rarity": "Golden"
+  },
+  "golden arceus": {
+    "Rarity": "Golden"
+  },
+  "golden victini": {
+    "Rarity": "Golden"
+  },
+  "golden oshawott": {
+    "Rarity": "Golden"
+  },
+  "golden dewott": {
+    "Rarity": "Golden"
+  },
+  "golden samurott": {
+    "Rarity": "Golden"
+  },
+  "golden zorua": {
+    "Rarity": "Golden"
+  },
+  "golden zoroark": {
+    "Rarity": "Golden"
+  },
+  "golden ducklett": {
+    "Rarity": "Golden"
+  },
+  "golden swanna": {
+    "Rarity": "Golden"
+  },
+  "golden emolga": {
+    "Rarity": "Golden"
+  },
+  "golden litwick": {
+    "Rarity": "Golden"
+  },
+  "golden lampent": {
+    "Rarity": "Golden"
+  },
+  "golden chandelure": {
+    "Rarity": "Golden"
+  },
+  "golden cubchoo": {
+    "Rarity": "Golden"
+  },
+  "golden beartic": {
+    "Rarity": "Golden"
+  },
+  "golden shelmet": {
+    "Rarity": "Golden"
+  },
+  "golden accelgor": {
+    "Rarity": "Golden"
+  },
+  "golden vullaby": {
+    "Rarity": "Golden"
+  },
+  "golden mandibuzz": {
+    "Rarity": "Golden"
+  },
+  "golden deino": {
+    "Rarity": "Golden"
+  },
+  "golden zweilous": {
+    "Rarity": "Golden"
+  },
+  "golden hydreigon": {
+    "Rarity": "Golden"
+  },
+  "golden reshiram": {
+    "Rarity": "Golden"
+  },
+  "golden zekrom": {
+    "Rarity": "Golden"
+  },
+  "golden kyurem": {
+    "Rarity": "Golden"
+  },
+  "golden keldeo": {
+    "Rarity": "Golden"
+  },
+  "golden genesect": {
+    "Rarity": "Golden"
+  },
+  "golden bunnelby": {
+    "Rarity": "Golden"
+  },
+  "golden diggersby": {
+    "Rarity": "Golden"
+  },
+  "golden swirlix": {
+    "Rarity": "Golden"
+  },
+  "golden slurpuff": {
+    "Rarity": "Golden"
+  },
+  "golden sylveon": {
+    "Rarity": "Golden"
+  },
+  "golden goomy": {
+    "Rarity": "Golden"
+  },
+  "golden sliggoo": {
+    "Rarity": "Golden"
+  },
+  "golden goodra": {
+    "Rarity": "Golden"
+  },
+  "golden pumpkaboo": {
+    "Rarity": "Golden"
+  },
+  "golden gourgeist": {
+    "Rarity": "Golden"
+  },
+  "golden xerneas": {
+    "Rarity": "Golden"
+  },
+  "golden yveltal": {
+    "Rarity": "Golden"
+  },
+  "golden diancie": {
+    "Rarity": "Golden"
+  },
+  "golden hoopa": {
+    "Rarity": "Golden"
+  },
+  "golden minior": {
+    "Rarity": "Golden"
+  },
+  "golden marshadow": {
+    "Rarity": "Golden"
+  },
+  "golden scorbunny": {
+    "Rarity": "Golden"
+  },
+  "golden raboot": {
+    "Rarity": "Golden"
+  },
+  "golden cinderace": {
+    "Rarity": "Golden"
+  },
+  "golden eiscue": {
+    "Rarity": "Golden"
+  },
+  "golden zacian": {
+    "Rarity": "Golden"
+  },
+  "shiny bulbasaur": {
+    "Rarity": "Shiny"
+  },
+  "shiny ivysaur": {
+    "Rarity": "Shiny"
+  },
+  "shiny venusaur": {
+    "Rarity": "Shiny"
+  },
+  "shiny charmander": {
+    "Rarity": "Shiny"
+  },
+  "shiny charmeleon": {
+    "Rarity": "Shiny"
+  },
+  "shiny charizard": {
+    "Rarity": "Shiny"
+  },
+  "shiny squirtle": {
+    "Rarity": "Shiny"
+  },
+  "shiny wartortle": {
+    "Rarity": "Shiny"
+  },
+  "shiny blastoise": {
+    "Rarity": "Shiny"
+  },
+  "shiny caterpie": {
+    "Rarity": "Shiny"
+  },
+  "shiny metapod": {
+    "Rarity": "Shiny"
+  },
+  "shiny butterfree": {
+    "Rarity": "Shiny"
+  },
+  "shiny weedle": {
+    "Rarity": "Shiny"
+  },
+  "shiny kakuna": {
+    "Rarity": "Shiny"
+  },
+  "shiny beedrill": {
+    "Rarity": "Shiny"
+  },
+  "shiny pidgey": {
+    "Rarity": "Shiny"
+  },
+  "shiny pidgeotto": {
+    "Rarity": "Shiny"
+  },
+  "shiny pidgeot": {
+    "Rarity": "Shiny"
+  },
+  "shiny rattata": {
+    "Rarity": "Shiny"
+  },
+  "shiny raticate": {
+    "Rarity": "Shiny"
+  },
+  "shiny spearow": {
+    "Rarity": "Shiny"
+  },
+  "shiny fearow": {
+    "Rarity": "Shiny"
+  },
+  "shiny ekans": {
+    "Rarity": "Shiny"
+  },
+  "shiny arbok": {
+    "Rarity": "Shiny"
+  },
+  "shiny pikachu": {
+    "Rarity": "Shiny"
+  },
+  "shiny raichu": {
+    "Rarity": "Shiny"
+  },
+  "shiny sandshrew": {
+    "Rarity": "Shiny"
+  },
+  "shiny sandslash": {
+    "Rarity": "Shiny"
+  },
+  "shiny nidoranf": {
+    "Rarity": "Shiny"
+  },
+  "shiny nidorina": {
+    "Rarity": "Shiny"
+  },
+  "shiny nidoqueen": {
+    "Rarity": "Shiny"
+  },
+  "shiny nidoranm": {
+    "Rarity": "Shiny"
+  },
+  "shiny nidorino": {
+    "Rarity": "Shiny"
+  },
+  "shiny nidoking": {
+    "Rarity": "Shiny"
+  },
+  "shiny clefairy": {
+    "Rarity": "Shiny"
+  },
+  "shiny clefable": {
+    "Rarity": "Shiny"
+  },
+  "shiny vulpix": {
+    "Rarity": "Shiny"
+  },
+  "shiny ninetales": {
+    "Rarity": "Shiny"
+  },
+  "shiny jigglypuff": {
+    "Rarity": "Shiny"
+  },
+  "shiny wigglytuff": {
+    "Rarity": "Shiny"
+  },
+  "shiny zubat": {
+    "Rarity": "Shiny"
+  },
+  "shiny golbat": {
+    "Rarity": "Shiny"
+  },
+  "shiny oddish": {
+    "Rarity": "Shiny"
+  },
+  "shiny gloom": {
+    "Rarity": "Shiny"
+  },
+  "shiny vileplume": {
+    "Rarity": "Shiny"
+  },
+  "shiny paras": {
+    "Rarity": "Shiny"
+  },
+  "shiny parasect": {
+    "Rarity": "Shiny"
+  },
+  "shiny venonat": {
+    "Rarity": "Shiny"
+  },
+  "shiny venomoth": {
+    "Rarity": "Shiny"
+  },
+  "shiny diglett": {
+    "Rarity": "Shiny"
+  },
+  "shiny dugtrio": {
+    "Rarity": "Shiny"
+  },
+  "shiny meowth": {
+    "Rarity": "Shiny"
+  },
+  "shiny persian": {
+    "Rarity": "Shiny"
+  },
+  "shiny psyduck": {
+    "Rarity": "Shiny"
+  },
+  "shiny golduck": {
+    "Rarity": "Shiny"
+  },
+  "shiny mankey": {
+    "Rarity": "Shiny"
+  },
+  "shiny primeape": {
+    "Rarity": "Shiny"
+  },
+  "shiny growlithe": {
+    "Rarity": "Shiny"
+  },
+  "shiny arcanine": {
+    "Rarity": "Shiny"
+  },
+  "shiny poliwag": {
+    "Rarity": "Shiny"
+  },
+  "shiny poliwhirl": {
+    "Rarity": "Shiny"
+  },
+  "shiny poliwrath": {
+    "Rarity": "Shiny"
+  },
+  "shiny abra": {
+    "Rarity": "Shiny"
+  },
+  "shiny kadabra": {
+    "Rarity": "Shiny"
+  },
+  "shiny alakazam": {
+    "Rarity": "Shiny"
+  },
+  "shiny machop": {
+    "Rarity": "Shiny"
+  },
+  "shiny machoke": {
+    "Rarity": "Shiny"
+  },
+  "shiny machamp": {
+    "Rarity": "Shiny"
+  },
+  "shiny bellsprout": {
+    "Rarity": "Shiny"
+  },
+  "shiny weepinbell": {
+    "Rarity": "Shiny"
+  },
+  "shiny victreebel": {
+    "Rarity": "Shiny"
+  },
+  "shiny tentacool": {
+    "Rarity": "Shiny"
+  },
+  "shiny tentacruel": {
+    "Rarity": "Shiny"
+  },
+  "shiny geodude": {
+    "Rarity": "Shiny"
+  },
+  "shiny graveler": {
+    "Rarity": "Shiny"
+  },
+  "shiny golem": {
+    "Rarity": "Shiny"
+  },
+  "shiny ponyta": {
+    "Rarity": "Shiny"
+  },
+  "shiny rapidash": {
+    "Rarity": "Shiny"
+  },
+  "shiny slowpoke": {
+    "Rarity": "Shiny"
+  },
+  "shiny slowbro": {
+    "Rarity": "Shiny"
+  },
+  "shiny magnemite": {
+    "Rarity": "Shiny"
+  },
+  "shiny magneton": {
+    "Rarity": "Shiny"
+  },
+  "shiny farfetchd": {
+    "Rarity": "Shiny"
+  },
+  "shiny doduo": {
+    "Rarity": "Shiny"
+  },
+  "shiny dodrio": {
+    "Rarity": "Shiny"
+  },
+  "shiny seel": {
+    "Rarity": "Shiny"
+  },
+  "shiny dewgong": {
+    "Rarity": "Shiny"
+  },
+  "shiny grimer": {
+    "Rarity": "Shiny"
+  },
+  "shiny muk": {
+    "Rarity": "Shiny"
+  },
+  "shiny shellder": {
+    "Rarity": "Shiny"
+  },
+  "shiny cloyster": {
+    "Rarity": "Shiny"
+  },
+  "shiny gastly": {
+    "Rarity": "Shiny"
+  },
+  "shiny haunter": {
+    "Rarity": "Shiny"
+  },
+  "shiny gengar": {
+    "Rarity": "Shiny"
+  },
+  "shiny onix": {
+    "Rarity": "Shiny"
+  },
+  "shiny drowzee": {
+    "Rarity": "Shiny"
+  },
+  "shiny hypno": {
+    "Rarity": "Shiny"
+  },
+  "shiny krabby": {
+    "Rarity": "Shiny"
+  },
+  "shiny kingler": {
+    "Rarity": "Shiny"
+  },
+  "shiny voltorb": {
+    "Rarity": "Shiny"
+  },
+  "shiny electrode": {
+    "Rarity": "Shiny"
+  },
+  "shiny exeggcute": {
+    "Rarity": "Shiny"
+  },
+  "shiny exeggutor": {
+    "Rarity": "Shiny"
+  },
+  "shiny cubone": {
+    "Rarity": "Shiny"
+  },
+  "shiny marowak": {
+    "Rarity": "Shiny"
+  },
+  "shiny hitmonlee": {
+    "Rarity": "Shiny"
+  },
+  "shiny hitmonchan": {
+    "Rarity": "Shiny"
+  },
+  "shiny lickitung": {
+    "Rarity": "Shiny"
+  },
+  "shiny koffing": {
+    "Rarity": "Shiny"
+  },
+  "shiny weezing": {
+    "Rarity": "Shiny"
+  },
+  "shiny rhyhorn": {
+    "Rarity": "Shiny"
+  },
+  "shiny rhydon": {
+    "Rarity": "Shiny"
+  },
+  "shiny chansey": {
+    "Rarity": "Shiny"
+  },
+  "shiny tangela": {
+    "Rarity": "Shiny"
+  },
+  "shiny kangaskhan": {
+    "Rarity": "Shiny"
+  },
+  "shiny horsea": {
+    "Rarity": "Shiny"
+  },
+  "shiny seadra": {
+    "Rarity": "Shiny"
+  },
+  "shiny goldeen": {
+    "Rarity": "Shiny"
+  },
+  "shiny seaking": {
+    "Rarity": "Shiny"
+  },
+  "shiny staryu": {
+    "Rarity": "Shiny"
+  },
+  "shiny starmie": {
+    "Rarity": "Shiny"
+  },
+  "shiny mrmime": {
+    "Rarity": "Shiny"
+  },
+  "shiny scyther": {
+    "Rarity": "Shiny"
+  },
+  "shiny jynx": {
+    "Rarity": "Shiny"
+  },
+  "shiny electabuzz": {
+    "Rarity": "Shiny"
+  },
+  "shiny magmar": {
+    "Rarity": "Shiny"
+  },
+  "shiny pinsir": {
+    "Rarity": "Shiny"
+  },
+  "shiny tauros": {
+    "Rarity": "Shiny"
+  },
+  "shiny magikarp": {
+    "Rarity": "Shiny"
+  },
+  "shiny gyarados": {
+    "Rarity": "Shiny"
+  },
+  "shiny lapras": {
+    "Rarity": "Shiny"
+  },
+  "shiny ditto": {
+    "Rarity": "Shiny"
+  },
+  "shiny eevee": {
+    "Rarity": "Shiny"
+  },
+  "shiny vaporeon": {
+    "Rarity": "Shiny"
+  },
+  "shiny jolteon": {
+    "Rarity": "Shiny"
+  },
+  "shiny flareon": {
+    "Rarity": "Shiny"
+  },
+  "shiny porygon": {
+    "Rarity": "Shiny"
+  },
+  "shiny omanyte": {
+    "Rarity": "Shiny"
+  },
+  "shiny omastar": {
+    "Rarity": "Shiny"
+  },
+  "shiny kabuto": {
+    "Rarity": "Shiny"
+  },
+  "shiny kabutops": {
+    "Rarity": "Shiny"
+  },
+  "shiny aerodactyl": {
+    "Rarity": "Shiny"
+  },
+  "shiny snorlax": {
+    "Rarity": "Shiny"
+  },
+  "shiny articuno": {
+    "Rarity": "Shiny"
+  },
+  "shiny zapdos": {
+    "Rarity": "Shiny"
+  },
+  "shiny moltres": {
+    "Rarity": "Shiny"
+  },
+  "shiny dratini": {
+    "Rarity": "Shiny"
+  },
+  "shiny dragonair": {
+    "Rarity": "Shiny"
+  },
+  "shiny dragonite": {
+    "Rarity": "Shiny"
+  },
+  "shiny mewtwo": {
+    "Rarity": "Shiny"
+  },
+  "shiny mew": {
+    "Rarity": "Shiny"
+  },
+  "shiny chikorita": {
+    "Rarity": "Shiny"
+  },
+  "shiny bayleef": {
+    "Rarity": "Shiny"
+  },
+  "shiny meganium": {
+    "Rarity": "Shiny"
+  },
+  "shiny cyndaquil": {
+    "Rarity": "Shiny"
+  },
+  "shiny quilava": {
+    "Rarity": "Shiny"
+  },
+  "shiny typhlosion": {
+    "Rarity": "Shiny"
+  },
+  "shiny totodile": {
+    "Rarity": "Shiny"
+  },
+  "shiny croconaw": {
+    "Rarity": "Shiny"
+  },
+  "shiny feraligatr": {
+    "Rarity": "Shiny"
+  },
+  "shiny sentret": {
+    "Rarity": "Shiny"
+  },
+  "shiny furret": {
+    "Rarity": "Shiny"
+  },
+  "shiny hoothoot": {
+    "Rarity": "Shiny"
+  },
+  "shiny noctowl": {
+    "Rarity": "Shiny"
+  },
+  "shiny ledyba": {
+    "Rarity": "Shiny"
+  },
+  "shiny ledian": {
+    "Rarity": "Shiny"
+  },
+  "shiny spinarak": {
+    "Rarity": "Shiny"
+  },
+  "shiny ariados": {
+    "Rarity": "Shiny"
+  },
+  "shiny crobat": {
+    "Rarity": "Shiny"
+  },
+  "shiny chinchou": {
+    "Rarity": "Shiny"
+  },
+  "shiny lanturn": {
+    "Rarity": "Shiny"
+  },
+  "shiny pichu": {
+    "Rarity": "Shiny"
+  },
+  "shiny cleffa": {
+    "Rarity": "Shiny"
+  },
+  "shiny igglybuff": {
+    "Rarity": "Shiny"
+  },
+  "shiny togepi": {
+    "Rarity": "Shiny"
+  },
+  "shiny togetic": {
+    "Rarity": "Shiny"
+  },
+  "shiny natu": {
+    "Rarity": "Shiny"
+  },
+  "shiny xatu": {
+    "Rarity": "Shiny"
+  },
+  "shiny mareep": {
+    "Rarity": "Shiny"
+  },
+  "shiny flaaffy": {
+    "Rarity": "Shiny"
+  },
+  "shiny ampharos": {
+    "Rarity": "Shiny"
+  },
+  "shiny bellossom": {
+    "Rarity": "Shiny"
+  },
+  "shiny marill": {
+    "Rarity": "Shiny"
+  },
+  "shiny azumarill": {
+    "Rarity": "Shiny"
+  },
+  "shiny sudowoodo": {
+    "Rarity": "Shiny"
+  },
+  "shiny politoed": {
+    "Rarity": "Shiny"
+  },
+  "shiny hoppip": {
+    "Rarity": "Shiny"
+  },
+  "shiny skiploom": {
+    "Rarity": "Shiny"
+  },
+  "shiny jumpluff": {
+    "Rarity": "Shiny"
+  },
+  "shiny aipom": {
+    "Rarity": "Shiny"
+  },
+  "shiny sunkern": {
+    "Rarity": "Shiny"
+  },
+  "shiny sunflora": {
+    "Rarity": "Shiny"
+  },
+  "shiny yanma": {
+    "Rarity": "Shiny"
+  },
+  "shiny wooper": {
+    "Rarity": "Shiny"
+  },
+  "shiny quagsire": {
+    "Rarity": "Shiny"
+  },
+  "shiny espeon": {
+    "Rarity": "Shiny"
+  },
+  "shiny umbreon": {
+    "Rarity": "Shiny"
+  },
+  "shiny murkrow": {
+    "Rarity": "Shiny"
+  },
+  "shiny slowking": {
+    "Rarity": "Shiny"
+  },
+  "shiny misdreavus": {
+    "Rarity": "Shiny"
+  },
+  "shiny unown": {
+    "Rarity": "Shiny"
+  },
+  "shiny wobbuffet": {
+    "Rarity": "Shiny"
+  },
+  "shiny girafarig": {
+    "Rarity": "Shiny"
+  },
+  "shiny pineco": {
+    "Rarity": "Shiny"
+  },
+  "shiny forretress": {
+    "Rarity": "Shiny"
+  },
+  "shiny dunsparce": {
+    "Rarity": "Shiny"
+  },
+  "shiny gligar": {
+    "Rarity": "Shiny"
+  },
+  "shiny steelix": {
+    "Rarity": "Shiny"
+  },
+  "shiny snubbull": {
+    "Rarity": "Shiny"
+  },
+  "shiny granbull": {
+    "Rarity": "Shiny"
+  },
+  "shiny qwilfish": {
+    "Rarity": "Shiny"
+  },
+  "shiny scizor": {
+    "Rarity": "Shiny"
+  },
+  "shiny shuckle": {
+    "Rarity": "Shiny"
+  },
+  "shiny heracross": {
+    "Rarity": "Shiny"
+  },
+  "shiny sneasel": {
+    "Rarity": "Shiny"
+  },
+  "shiny teddiursa": {
+    "Rarity": "Shiny"
+  },
+  "shiny ursaring": {
+    "Rarity": "Shiny"
+  },
+  "shiny slugma": {
+    "Rarity": "Shiny"
+  },
+  "shiny magcargo": {
+    "Rarity": "Shiny"
+  },
+  "shiny swinub": {
+    "Rarity": "Shiny"
+  },
+  "shiny piloswine": {
+    "Rarity": "Shiny"
+  },
+  "shiny corsola": {
+    "Rarity": "Shiny"
+  },
+  "shiny remoraid": {
+    "Rarity": "Shiny"
+  },
+  "shiny octillery": {
+    "Rarity": "Shiny"
+  },
+  "shiny delibird": {
+    "Rarity": "Shiny"
+  },
+  "shiny mantine": {
+    "Rarity": "Shiny"
+  },
+  "shiny skarmory": {
+    "Rarity": "Shiny"
+  },
+  "shiny houndour": {
+    "Rarity": "Shiny"
+  },
+  "shiny houndoom": {
+    "Rarity": "Shiny"
+  },
+  "shiny kingdra": {
+    "Rarity": "Shiny"
+  },
+  "shiny phanpy": {
+    "Rarity": "Shiny"
+  },
+  "shiny donphan": {
+    "Rarity": "Shiny"
+  },
+  "shiny porygon2": {
+    "Rarity": "Shiny"
+  },
+  "shiny stantler": {
+    "Rarity": "Shiny"
+  },
+  "shiny smeargle": {
+    "Rarity": "Shiny"
+  },
+  "shiny tyrogue": {
+    "Rarity": "Shiny"
+  },
+  "shiny hitmontop": {
+    "Rarity": "Shiny"
+  },
+  "shiny smoochum": {
+    "Rarity": "Shiny"
+  },
+  "shiny elekid": {
+    "Rarity": "Shiny"
+  },
+  "shiny magby": {
+    "Rarity": "Shiny"
+  },
+  "shiny miltank": {
+    "Rarity": "Shiny"
+  },
+  "shiny blissey": {
+    "Rarity": "Shiny"
+  },
+  "shiny raikou": {
+    "Rarity": "Shiny"
+  },
+  "shiny entei": {
+    "Rarity": "Shiny"
+  },
+  "shiny suicune": {
+    "Rarity": "Shiny"
+  },
+  "shiny larvitar": {
+    "Rarity": "Shiny"
+  },
+  "shiny pupitar": {
+    "Rarity": "Shiny"
+  },
+  "shiny tyranitar": {
+    "Rarity": "Shiny"
+  },
+  "shiny lugia": {
+    "Rarity": "Shiny"
+  },
+  "shiny ho-oh": {
+    "Rarity": "Shiny"
+  },
+  "shiny celebi": {
+    "Rarity": "Shiny"
+  },
+  "shiny treecko": {
+    "Rarity": "Shiny"
+  },
+  "shiny torchic": {
+    "Rarity": "Shiny"
+  },
+  "shiny combusken": {
+    "Rarity": "Shiny"
+  },
+  "shiny blaziken": {
+    "Rarity": "Shiny"
+  },
+  "shiny mudkip": {
+    "Rarity": "Shiny"
+  },
+  "shiny marshtomp": {
+    "Rarity": "Shiny"
+  },
+  "shiny swampert": {
+    "Rarity": "Shiny"
+  },
+  "shiny poochyena": {
+    "Rarity": "Shiny"
+  },
+  "shiny mightyena": {
+    "Rarity": "Shiny"
+  },
+  "shiny zigzagoon": {
+    "Rarity": "Shiny"
+  },
+  "shiny linoone": {
+    "Rarity": "Shiny"
+  },
+  "shiny wurmple": {
+    "Rarity": "Shiny"
+  },
+  "shiny silcoon": {
+    "Rarity": "Shiny"
+  },
+  "shiny beautifly": {
+    "Rarity": "Shiny"
+  },
+  "shiny cascoon": {
+    "Rarity": "Shiny"
+  },
+  "shiny dustox": {
+    "Rarity": "Shiny"
+  },
+  "shiny lotad": {
+    "Rarity": "Shiny"
+  },
+  "shiny lombre": {
+    "Rarity": "Shiny"
+  },
+  "shiny ludicolo": {
+    "Rarity": "Shiny"
+  },
+  "shiny seedot": {
+    "Rarity": "Shiny"
+  },
+  "shiny nuzleaf": {
+    "Rarity": "Shiny"
+  },
+  "shiny shiftry": {
+    "Rarity": "Shiny"
+  },
+  "shiny taillow": {
+    "Rarity": "Shiny"
+  },
+  "shiny swellow": {
+    "Rarity": "Shiny"
+  },
+  "shiny wingull": {
+    "Rarity": "Shiny"
+  },
+  "shiny pelipper": {
+    "Rarity": "Shiny"
+  },
+  "shiny ralts": {
+    "Rarity": "Shiny"
+  },
+  "shiny kirlia": {
+    "Rarity": "Shiny"
+  },
+  "shiny gardevoir": {
+    "Rarity": "Shiny"
+  },
+  "shiny surskit": {
+    "Rarity": "Shiny"
+  },
+  "shiny masquerain": {
+    "Rarity": "Shiny"
+  },
+  "shiny shroomish": {
+    "Rarity": "Shiny"
+  },
+  "shiny breloom": {
+    "Rarity": "Shiny"
+  },
+  "shiny slakoth": {
+    "Rarity": "Shiny"
+  },
+  "shiny vigoroth": {
+    "Rarity": "Shiny"
+  },
+  "shiny slaking": {
+    "Rarity": "Shiny"
+  },
+  "shiny nincada": {
+    "Rarity": "Shiny"
+  },
+  "shiny ninjask": {
+    "Rarity": "Shiny"
+  },
+  "shiny shedinja": {
+    "Rarity": "Shiny"
+  },
+  "shiny whismur": {
+    "Rarity": "Shiny"
+  },
+  "shiny loudred": {
+    "Rarity": "Shiny"
+  },
+  "shiny exploud": {
+    "Rarity": "Shiny"
+  },
+  "shiny makuhita": {
+    "Rarity": "Shiny"
+  },
+  "shiny hariyama": {
+    "Rarity": "Shiny"
+  },
+  "shiny azurill": {
+    "Rarity": "Shiny"
+  },
+  "shiny nosepass": {
+    "Rarity": "Shiny"
+  },
+  "shiny skitty": {
+    "Rarity": "Shiny"
+  },
+  "shiny delcatty": {
+    "Rarity": "Shiny"
+  },
+  "shiny sableye": {
+    "Rarity": "Shiny"
+  },
+  "shiny mawile": {
+    "Rarity": "Shiny"
+  },
+  "shiny aron": {
+    "Rarity": "Shiny"
+  },
+  "shiny lairon": {
+    "Rarity": "Shiny"
+  },
+  "shiny aggron": {
+    "Rarity": "Shiny"
+  },
+  "shiny meditite": {
+    "Rarity": "Shiny"
+  },
+  "shiny medicham": {
+    "Rarity": "Shiny"
+  },
+  "shiny electrike": {
+    "Rarity": "Shiny"
+  },
+  "shiny manectric": {
+    "Rarity": "Shiny"
+  },
+  "shiny plusle": {
+    "Rarity": "Shiny"
+  },
+  "shiny minun": {
+    "Rarity": "Shiny"
+  },
+  "shiny volbeat": {
+    "Rarity": "Shiny"
+  },
+  "shiny illumise": {
+    "Rarity": "Shiny"
+  },
+  "shiny roselia": {
+    "Rarity": "Shiny"
+  },
+  "shiny gulpin": {
+    "Rarity": "Shiny"
+  },
+  "shiny swalot": {
+    "Rarity": "Shiny"
+  },
+  "shiny carvanha": {
+    "Rarity": "Shiny"
+  },
+  "shiny sharpedo": {
+    "Rarity": "Shiny"
+  },
+  "shiny wailmer": {
+    "Rarity": "Shiny"
+  },
+  "shiny wailord": {
+    "Rarity": "Shiny"
+  },
+  "shiny numel": {
+    "Rarity": "Shiny"
+  },
+  "shiny camerupt": {
+    "Rarity": "Shiny"
+  },
+  "shiny torkoal": {
+    "Rarity": "Shiny"
+  },
+  "shiny spoink": {
+    "Rarity": "Shiny"
+  },
+  "shiny grumpig": {
+    "Rarity": "Shiny"
+  },
+  "shiny spinda": {
+    "Rarity": "Shiny"
+  },
+  "shiny trapinch": {
+    "Rarity": "Shiny"
+  },
+  "shiny vibrava": {
+    "Rarity": "Shiny"
+  },
+  "shiny flygon": {
+    "Rarity": "Shiny"
+  },
+  "shiny cacnea": {
+    "Rarity": "Shiny"
+  },
+  "shiny cacturne": {
+    "Rarity": "Shiny"
+  },
+  "shiny swablu": {
+    "Rarity": "Shiny"
+  },
+  "shiny altaria": {
+    "Rarity": "Shiny"
+  },
+  "shiny zangoose": {
+    "Rarity": "Shiny"
+  },
+  "shiny seviper": {
+    "Rarity": "Shiny"
+  },
+  "shiny lunatone": {
+    "Rarity": "Shiny"
+  },
+  "shiny solrock": {
+    "Rarity": "Shiny"
+  },
+  "shiny barboach": {
+    "Rarity": "Shiny"
+  },
+  "shiny whiscash": {
+    "Rarity": "Shiny"
+  },
+  "shiny corphish": {
+    "Rarity": "Shiny"
+  },
+  "shiny crawdaunt": {
+    "Rarity": "Shiny"
+  },
+  "shiny baltoy": {
+    "Rarity": "Shiny"
+  },
+  "shiny claydol": {
+    "Rarity": "Shiny"
+  },
+  "shiny lileep": {
+    "Rarity": "Shiny"
+  },
+  "shiny cradily": {
+    "Rarity": "Shiny"
+  },
+  "shiny anorith": {
+    "Rarity": "Shiny"
+  },
+  "shiny armaldo": {
+    "Rarity": "Shiny"
+  },
+  "shiny feebas": {
+    "Rarity": "Shiny"
+  },
+  "shiny milotic": {
+    "Rarity": "Shiny"
+  },
+  "shiny castform": {
+    "Rarity": "Shiny"
+  },
+  "shiny kecleon": {
+    "Rarity": "Shiny"
+  },
+  "shiny shuppet": {
+    "Rarity": "Shiny"
+  },
+  "shiny banette": {
+    "Rarity": "Shiny"
+  },
+  "shiny duskull": {
+    "Rarity": "Shiny"
+  },
+  "shiny dusclops": {
+    "Rarity": "Shiny"
+  },
+  "shiny tropius": {
+    "Rarity": "Shiny"
+  },
+  "shiny chimecho": {
+    "Rarity": "Shiny"
+  },
+  "shiny absol": {
+    "Rarity": "Shiny"
+  },
+  "shiny wynaut": {
+    "Rarity": "Shiny"
+  },
+  "shiny snorunt": {
+    "Rarity": "Shiny"
+  },
+  "shiny glalie": {
+    "Rarity": "Shiny"
+  },
+  "shiny spheal": {
+    "Rarity": "Shiny"
+  },
+  "shiny sealeo": {
+    "Rarity": "Shiny"
+  },
+  "shiny walrein": {
+    "Rarity": "Shiny"
+  },
+  "shiny clamperl": {
+    "Rarity": "Shiny"
+  },
+  "shiny huntail": {
+    "Rarity": "Shiny"
+  },
+  "shiny gorebyss": {
+    "Rarity": "Shiny"
+  },
+  "shiny relicanth": {
+    "Rarity": "Shiny"
+  },
+  "shiny luvdisc": {
+    "Rarity": "Shiny"
+  },
+  "shiny bagon": {
+    "Rarity": "Shiny"
+  },
+  "shiny shelgon": {
+    "Rarity": "Shiny"
+  },
+  "shiny salamence": {
+    "Rarity": "Shiny"
+  },
+  "shiny beldum": {
+    "Rarity": "Shiny"
+  },
+  "shiny metang": {
+    "Rarity": "Shiny"
+  },
+  "shiny metagross": {
+    "Rarity": "Shiny"
+  },
+  "shiny regirock": {
+    "Rarity": "Shiny"
+  },
+  "shiny regice": {
+    "Rarity": "Shiny"
+  },
+  "shiny registeel": {
+    "Rarity": "Shiny"
+  },
+  "shiny latias": {
+    "Rarity": "Shiny"
+  },
+  "shiny latios": {
+    "Rarity": "Shiny"
+  },
+  "shiny kyogre": {
+    "Rarity": "Shiny"
+  },
+  "shiny groudon": {
+    "Rarity": "Shiny"
+  },
+  "shiny rayquaza": {
+    "Rarity": "Shiny"
+  },
+  "shiny jirachi": {
+    "Rarity": "Shiny"
+  },
+  "shiny deoxys": {
+    "Rarity": "Shiny"
+  },
+  "shiny turtwig": {
+    "Rarity": "Shiny"
+  },
+  "shiny grotle": {
+    "Rarity": "Shiny"
+  },
+  "shiny torterra": {
+    "Rarity": "Shiny"
+  },
+  "shiny chimchar": {
+    "Rarity": "Shiny"
+  },
+  "shiny monferno": {
+    "Rarity": "Shiny"
+  },
+  "shiny infernape": {
+    "Rarity": "Shiny"
+  },
+  "shiny piplup": {
+    "Rarity": "Shiny"
+  },
+  "shiny prinplup": {
+    "Rarity": "Shiny"
+  },
+  "shiny empoleon": {
+    "Rarity": "Shiny"
+  },
+  "shiny starly": {
+    "Rarity": "Shiny"
+  },
+  "shiny staravia": {
+    "Rarity": "Shiny"
+  },
+  "shiny staraptor": {
+    "Rarity": "Shiny"
+  },
+  "shiny bidoof": {
+    "Rarity": "Shiny"
+  },
+  "shiny bibarel": {
+    "Rarity": "Shiny"
+  },
+  "shiny kricketot": {
+    "Rarity": "Shiny"
+  },
+  "shiny kricketune": {
+    "Rarity": "Shiny"
+  },
+  "shiny shinx": {
+    "Rarity": "Shiny"
+  },
+  "shiny luxio": {
+    "Rarity": "Shiny"
+  },
+  "shiny luxray": {
+    "Rarity": "Shiny"
+  },
+  "shiny budew": {
+    "Rarity": "Shiny"
+  },
+  "shiny roserade": {
+    "Rarity": "Shiny"
+  },
+  "shiny cranidos": {
+    "Rarity": "Shiny"
+  },
+  "shiny rampardos": {
+    "Rarity": "Shiny"
+  },
+  "shiny shieldon": {
+    "Rarity": "Shiny"
+  },
+  "shiny bastiodon": {
+    "Rarity": "Shiny"
+  },
+  "shiny burmy": {
+    "Rarity": "Shiny"
+  },
+  "shiny wormadam": {
+    "Rarity": "Shiny"
+  },
+  "shiny mothim": {
+    "Rarity": "Shiny"
+  },
+  "shiny combee": {
+    "Rarity": "Shiny"
+  },
+  "shiny vespiquen": {
+    "Rarity": "Shiny"
+  },
+  "shiny pachirisu": {
+    "Rarity": "Shiny"
+  },
+  "shiny buizel": {
+    "Rarity": "Shiny"
+  },
+  "shiny floatzel": {
+    "Rarity": "Shiny"
+  },
+  "shiny cherubi": {
+    "Rarity": "Shiny"
+  },
+  "shiny cherrim": {
+    "Rarity": "Shiny"
+  },
+  "shiny shellos": {
+    "Rarity": "Shiny"
+  },
+  "shiny gastrodon": {
+    "Rarity": "Shiny"
+  },
+  "shiny ambipom": {
+    "Rarity": "Shiny"
+  },
+  "shiny drifloon": {
+    "Rarity": "Shiny"
+  },
+  "shiny drifblim": {
+    "Rarity": "Shiny"
+  },
+  "shiny buneary": {
+    "Rarity": "Shiny"
+  },
+  "shiny lopunny": {
+    "Rarity": "Shiny"
+  },
+  "shiny mismagius": {
+    "Rarity": "Shiny"
+  },
+  "shiny honchkrow": {
+    "Rarity": "Shiny"
+  },
+  "shiny glameow": {
+    "Rarity": "Shiny"
+  },
+  "shiny purugly": {
+    "Rarity": "Shiny"
+  },
+  "shiny chingling": {
+    "Rarity": "Shiny"
+  },
+  "shiny stunky": {
+    "Rarity": "Shiny"
+  },
+  "shiny skuntank": {
+    "Rarity": "Shiny"
+  },
+  "shiny bronzor": {
+    "Rarity": "Shiny"
+  },
+  "shiny bronzong": {
+    "Rarity": "Shiny"
+  },
+  "shiny bonsly": {
+    "Rarity": "Shiny"
+  },
+  "shiny mimejr": {
+    "Rarity": "Shiny"
+  },
+  "shiny happiny": {
+    "Rarity": "Shiny"
+  },
+  "shiny chatot": {
+    "Rarity": "Shiny"
+  },
+  "shiny spiritomb": {
+    "Rarity": "Shiny"
+  },
+  "shiny gible": {
+    "Rarity": "Shiny"
+  },
+  "shiny gabite": {
+    "Rarity": "Shiny"
+  },
+  "shiny garchomp": {
+    "Rarity": "Shiny"
+  },
+  "shiny munchlax": {
+    "Rarity": "Shiny"
+  },
+  "shiny riolu": {
+    "Rarity": "Shiny"
+  },
+  "shiny lucario": {
+    "Rarity": "Shiny"
+  },
+  "shiny hippopotas": {
+    "Rarity": "Shiny"
+  },
+  "shiny hippowdon": {
+    "Rarity": "Shiny"
+  },
+  "shiny skorupi": {
+    "Rarity": "Shiny"
+  },
+  "shiny drapion": {
+    "Rarity": "Shiny"
+  },
+  "shiny croagunk": {
+    "Rarity": "Shiny"
+  },
+  "shiny toxicroak": {
+    "Rarity": "Shiny"
+  },
+  "shiny carnivine": {
+    "Rarity": "Shiny"
+  },
+  "shiny finneon": {
+    "Rarity": "Shiny"
+  },
+  "shiny lumineon": {
+    "Rarity": "Shiny"
+  },
+  "shiny mantyke": {
+    "Rarity": "Shiny"
+  },
+  "shiny snover": {
+    "Rarity": "Shiny"
+  },
+  "shiny abomasnow": {
+    "Rarity": "Shiny"
+  },
+  "shiny weavile": {
+    "Rarity": "Shiny"
+  },
+  "shiny magnezone": {
+    "Rarity": "Shiny"
+  },
+  "shiny lickilicky": {
+    "Rarity": "Shiny"
+  },
+  "shiny rhyperior": {
+    "Rarity": "Shiny"
+  },
+  "shiny tangrowth": {
+    "Rarity": "Shiny"
+  },
+  "shiny electivire": {
+    "Rarity": "Shiny"
+  },
+  "shiny magmortar": {
+    "Rarity": "Shiny"
+  },
+  "shiny togekiss": {
+    "Rarity": "Shiny"
+  },
+  "shiny yanmega": {
+    "Rarity": "Shiny"
+  },
+  "shiny leafeon": {
+    "Rarity": "Shiny"
+  },
+  "shiny glaceon": {
+    "Rarity": "Shiny"
+  },
+  "shiny gliscor": {
+    "Rarity": "Shiny"
+  },
+  "shiny mamoswine": {
+    "Rarity": "Shiny"
+  },
+  "shiny porygon-z": {
+    "Rarity": "Shiny"
+  },
+  "shiny gallade": {
+    "Rarity": "Shiny"
+  },
+  "shiny probopass": {
+    "Rarity": "Shiny"
+  },
+  "shiny dusknoir": {
+    "Rarity": "Shiny"
+  },
+  "shiny froslass": {
+    "Rarity": "Shiny"
+  },
+  "shiny rotom": {
+    "Rarity": "Shiny"
+  },
+  "shiny uxie": {
+    "Rarity": "Shiny"
+  },
+  "shiny mesprit": {
+    "Rarity": "Shiny"
+  },
+  "shiny azelf": {
+    "Rarity": "Shiny"
+  },
+  "shiny dialga": {
+    "Rarity": "Shiny"
+  },
+  "shiny palkia": {
+    "Rarity": "Shiny"
+  },
+  "shiny heatran": {
+    "Rarity": "Shiny"
+  },
+  "shiny regigigas": {
+    "Rarity": "Shiny"
+  },
+  "shiny giratina": {
+    "Rarity": "Shiny"
+  },
+  "shiny cresselia": {
+    "Rarity": "Shiny"
+  },
+  "shiny phione": {
+    "Rarity": "Shiny"
+  },
+  "shiny manaphy": {
+    "Rarity": "Shiny"
+  },
+  "shiny darkrai": {
+    "Rarity": "Shiny"
+  },
+  "shiny shaymin": {
+    "Rarity": "Shiny"
+  },
+  "shiny arceus": {
+    "Rarity": "Shiny"
+  },
+  "shiny victini": {
+    "Rarity": "Shiny"
+  },
+  "shiny snivy": {
+    "Rarity": "Shiny"
+  },
+  "shiny servine": {
+    "Rarity": "Shiny"
+  },
+  "shiny serperior": {
+    "Rarity": "Shiny"
+  },
+  "shiny tepig": {
+    "Rarity": "Shiny"
+  },
+  "shiny pignite": {
+    "Rarity": "Shiny"
+  },
+  "shiny emboar": {
+    "Rarity": "Shiny"
+  },
+  "shiny oshawott": {
+    "Rarity": "Shiny"
+  },
+  "shiny dewott": {
+    "Rarity": "Shiny"
+  },
+  "shiny samurott": {
+    "Rarity": "Shiny"
+  },
+  "shiny patrat": {
+    "Rarity": "Shiny"
+  },
+  "shiny watchog": {
+    "Rarity": "Shiny"
+  },
+  "shiny lillipup": {
+    "Rarity": "Shiny"
+  },
+  "shiny herdier": {
+    "Rarity": "Shiny"
+  },
+  "shiny stoutland": {
+    "Rarity": "Shiny"
+  },
+  "shiny purrloin": {
+    "Rarity": "Shiny"
+  },
+  "shiny liepard": {
+    "Rarity": "Shiny"
+  },
+  "shiny pansage": {
+    "Rarity": "Shiny"
+  },
+  "shiny simisage": {
+    "Rarity": "Shiny"
+  },
+  "shiny pansear": {
+    "Rarity": "Shiny"
+  },
+  "shiny simisear": {
+    "Rarity": "Shiny"
+  },
+  "shiny panpour": {
+    "Rarity": "Shiny"
+  },
+  "shiny simipour": {
+    "Rarity": "Shiny"
+  },
+  "shiny munna": {
+    "Rarity": "Shiny"
+  },
+  "shiny musharna": {
+    "Rarity": "Shiny"
+  },
+  "shiny pidove": {
+    "Rarity": "Shiny"
+  },
+  "shiny tranquill": {
+    "Rarity": "Shiny"
+  },
+  "shiny unfezant": {
+    "Rarity": "Shiny"
+  },
+  "shiny blitzle": {
+    "Rarity": "Shiny"
+  },
+  "shiny zebstrika": {
+    "Rarity": "Shiny"
+  },
+  "shiny roggenrola": {
+    "Rarity": "Shiny"
+  },
+  "shiny boldore": {
+    "Rarity": "Shiny"
+  },
+  "shiny gigalith": {
+    "Rarity": "Shiny"
+  },
+  "shiny woobat": {
+    "Rarity": "Shiny"
+  },
+  "shiny swoobat": {
+    "Rarity": "Shiny"
+  },
+  "shiny drilbur": {
+    "Rarity": "Shiny"
+  },
+  "shiny excadrill": {
+    "Rarity": "Shiny"
+  },
+  "shiny audino": {
+    "Rarity": "Shiny"
+  },
+  "shiny timburr": {
+    "Rarity": "Shiny"
+  },
+  "shiny gurdurr": {
+    "Rarity": "Shiny"
+  },
+  "shiny conkeldurr": {
+    "Rarity": "Shiny"
+  },
+  "shiny tympole": {
+    "Rarity": "Shiny"
+  },
+  "shiny palpitoad": {
+    "Rarity": "Shiny"
+  },
+  "shiny seismitoad": {
+    "Rarity": "Shiny"
+  },
+  "shiny throh": {
+    "Rarity": "Shiny"
+  },
+  "shiny sawk": {
+    "Rarity": "Shiny"
+  },
+  "shiny sewaddle": {
+    "Rarity": "Shiny"
+  },
+  "shiny swadloon": {
+    "Rarity": "Shiny"
+  },
+  "shiny leavanny": {
+    "Rarity": "Shiny"
+  },
+  "shiny venipede": {
+    "Rarity": "Shiny"
+  },
+  "shiny whirlipede": {
+    "Rarity": "Shiny"
+  },
+  "shiny scolipede": {
+    "Rarity": "Shiny"
+  },
+  "shiny cottonee": {
+    "Rarity": "Shiny"
+  },
+  "shiny whimsicott": {
+    "Rarity": "Shiny"
+  },
+  "shiny petilil": {
+    "Rarity": "Shiny"
+  },
+  "shiny lilligant": {
+    "Rarity": "Shiny"
+  },
+  "shiny basculin": {
+    "Rarity": "Shiny"
+  },
+  "shiny sandile": {
+    "Rarity": "Shiny"
+  },
+  "shiny krokorok": {
+    "Rarity": "Shiny"
+  },
+  "shiny krookodile": {
+    "Rarity": "Shiny"
+  },
+  "shiny darumaka": {
+    "Rarity": "Shiny"
+  },
+  "shiny darmanitan": {
+    "Rarity": "Shiny"
+  },
+  "shiny maractus": {
+    "Rarity": "Shiny"
+  },
+  "shiny dwebble": {
+    "Rarity": "Shiny"
+  },
+  "shiny crustle": {
+    "Rarity": "Shiny"
+  },
+  "shiny scraggy": {
+    "Rarity": "Shiny"
+  },
+  "shiny scrafty": {
+    "Rarity": "Shiny"
+  },
+  "shiny sigilyph": {
+    "Rarity": "Shiny"
+  },
+  "shiny yamask": {
+    "Rarity": "Shiny"
+  },
+  "shiny cofagrigus": {
+    "Rarity": "Shiny"
+  },
+  "shiny tirtouga": {
+    "Rarity": "Shiny"
+  },
+  "shiny carracosta": {
+    "Rarity": "Shiny"
+  },
+  "shiny archen": {
+    "Rarity": "Shiny"
+  },
+  "shiny archeops": {
+    "Rarity": "Shiny"
+  },
+  "shiny trubbish": {
+    "Rarity": "Shiny"
+  },
+  "shiny garbodor": {
+    "Rarity": "Shiny"
+  },
+  "shiny zorua": {
+    "Rarity": "Shiny"
+  },
+  "shiny zoroark": {
+    "Rarity": "Shiny"
+  },
+  "shiny minccino": {
+    "Rarity": "Shiny"
+  },
+  "shiny cinccino": {
+    "Rarity": "Shiny"
+  },
+  "shiny gothita": {
+    "Rarity": "Shiny"
+  },
+  "shiny gothorita": {
+    "Rarity": "Shiny"
+  },
+  "shiny gothitelle": {
+    "Rarity": "Shiny"
+  },
+  "shiny solosis": {
+    "Rarity": "Shiny"
+  },
+  "shiny duosion": {
+    "Rarity": "Shiny"
+  },
+  "shiny reuniclus": {
+    "Rarity": "Shiny"
+  },
+  "shiny ducklett": {
+    "Rarity": "Shiny"
+  },
+  "shiny swanna": {
+    "Rarity": "Shiny"
+  },
+  "shiny vanillite": {
+    "Rarity": "Shiny"
+  },
+  "shiny vanillish": {
+    "Rarity": "Shiny"
+  },
+  "shiny vanilluxe": {
+    "Rarity": "Shiny"
+  },
+  "shiny deerling": {
+    "Rarity": "Shiny"
+  },
+  "shiny sawsbuck": {
+    "Rarity": "Shiny"
+  },
+  "shiny emolga": {
+    "Rarity": "Shiny"
+  },
+  "shiny karrablast": {
+    "Rarity": "Shiny"
+  },
+  "shiny escavalier": {
+    "Rarity": "Shiny"
+  },
+  "shiny foongus": {
+    "Rarity": "Shiny"
+  },
+  "shiny amoonguss": {
+    "Rarity": "Shiny"
+  },
+  "shiny frillish": {
+    "Rarity": "Shiny"
+  },
+  "shiny jellicent": {
+    "Rarity": "Shiny"
+  },
+  "shiny alomomola": {
+    "Rarity": "Shiny"
+  },
+  "shiny joltik": {
+    "Rarity": "Shiny"
+  },
+  "shiny galvantula": {
+    "Rarity": "Shiny"
+  },
+  "shiny ferroseed": {
+    "Rarity": "Shiny"
+  },
+  "shiny ferrothorn": {
+    "Rarity": "Shiny"
+  },
+  "shiny klink": {
+    "Rarity": "Shiny"
+  },
+  "shiny klang": {
+    "Rarity": "Shiny"
+  },
+  "shiny klinklang": {
+    "Rarity": "Shiny"
+  },
+  "shiny tynamo": {
+    "Rarity": "Shiny"
+  },
+  "shiny eelektrik": {
+    "Rarity": "Shiny"
+  },
+  "shiny eelektross": {
+    "Rarity": "Shiny"
+  },
+  "shiny elgyem": {
+    "Rarity": "Shiny"
+  },
+  "shiny beheeyem": {
+    "Rarity": "Shiny"
+  },
+  "shiny litwick": {
+    "Rarity": "Shiny"
+  },
+  "shiny lampent": {
+    "Rarity": "Shiny"
+  },
+  "shiny chandelure": {
+    "Rarity": "Shiny"
+  },
+  "shiny axew": {
+    "Rarity": "Shiny"
+  },
+  "shiny fraxure": {
+    "Rarity": "Shiny"
+  },
+  "shiny haxorus": {
+    "Rarity": "Shiny"
+  },
+  "shiny cubchoo": {
+    "Rarity": "Shiny"
+  },
+  "shiny beartic": {
+    "Rarity": "Shiny"
+  },
+  "shiny cryogonal": {
+    "Rarity": "Shiny"
+  },
+  "shiny shelmet": {
+    "Rarity": "Shiny"
+  },
+  "shiny accelgor": {
+    "Rarity": "Shiny"
+  },
+  "shiny stunfisk": {
+    "Rarity": "Shiny"
+  },
+  "shiny mienfoo": {
+    "Rarity": "Shiny"
+  },
+  "shiny mienshao": {
+    "Rarity": "Shiny"
+  },
+  "shiny druddigon": {
+    "Rarity": "Shiny"
+  },
+  "shiny golett": {
+    "Rarity": "Shiny"
+  },
+  "shiny golurk": {
+    "Rarity": "Shiny"
+  },
+  "shiny pawniard": {
+    "Rarity": "Shiny"
+  },
+  "shiny bisharp": {
+    "Rarity": "Shiny"
+  },
+  "shiny bouffalant": {
+    "Rarity": "Shiny"
+  },
+  "shiny rufflet": {
+    "Rarity": "Shiny"
+  },
+  "shiny braviary": {
+    "Rarity": "Shiny"
+  },
+  "shiny vullaby": {
+    "Rarity": "Shiny"
+  },
+  "shiny mandibuzz": {
+    "Rarity": "Shiny"
+  },
+  "shiny heatmor": {
+    "Rarity": "Shiny"
+  },
+  "shiny durant": {
+    "Rarity": "Shiny"
+  },
+  "shiny deino": {
+    "Rarity": "Shiny"
+  },
+  "shiny zweilous": {
+    "Rarity": "Shiny"
+  },
+  "shiny hydreigon": {
+    "Rarity": "Shiny"
+  },
+  "shiny larvesta": {
+    "Rarity": "Shiny"
+  },
+  "shiny volcarona": {
+    "Rarity": "Shiny"
+  },
+  "shiny cobalion": {
+    "Rarity": "Shiny"
+  },
+  "shiny terrakion": {
+    "Rarity": "Shiny"
+  },
+  "shiny virizion": {
+    "Rarity": "Shiny"
+  },
+  "shiny tornadus": {
+    "Rarity": "Shiny"
+  },
+  "shiny thundurus": {
+    "Rarity": "Shiny"
+  },
+  "shiny reshiram": {
+    "Rarity": "Shiny"
+  },
+  "shiny zekrom": {
+    "Rarity": "Shiny"
+  },
+  "shiny landorus": {
+    "Rarity": "Shiny"
+  },
+  "shiny kyurem": {
+    "Rarity": "Shiny"
+  },
+  "shiny keldeo": {
+    "Rarity": "Shiny"
+  },
+  "shiny meloetta": {
+    "Rarity": "Shiny"
+  },
+  "shiny genesect": {
+    "Rarity": "Shiny"
+  },
+  "shiny xerneas": {
+    "Rarity": "Shiny"
+  },
+  "shiny yveltal": {
+    "Rarity": "Shiny"
+  },
+  "shiny zygarde": {
+    "Rarity": "Shiny"
+  },
+  "shiny diancie": {
+    "Rarity": "Shiny"
+  },
+  "shiny hoopa": {
+    "Rarity": "Shiny"
+  },
+  "shiny volcanion": {
+    "Rarity": "Shiny"
+  },
+  "shiny rowlet": {
+    "Rarity": "Shiny"
+  },
+  "shiny dartrix": {
+    "Rarity": "Shiny"
+  },
+  "shiny decidueye": {
+    "Rarity": "Shiny"
+  },
+  "shiny litten": {
+    "Rarity": "Shiny"
+  },
+  "shiny torracat": {
+    "Rarity": "Shiny"
+  },
+  "shiny incineroar": {
+    "Rarity": "Shiny"
+  },
+  "shiny popplio": {
+    "Rarity": "Shiny"
+  },
+  "shiny brionne": {
+    "Rarity": "Shiny"
+  },
+  "shiny primarina": {
+    "Rarity": "Shiny"
+  },
+  "shiny pikipek": {
+    "Rarity": "Shiny"
+  },
+  "shiny trumbeak": {
+    "Rarity": "Shiny"
+  },
+  "shiny toucannon": {
+    "Rarity": "Shiny"
+  },
+  "shiny yungoos": {
+    "Rarity": "Shiny"
+  },
+  "shiny gumshoos": {
+    "Rarity": "Shiny"
+  },
+  "shiny grubbin": {
+    "Rarity": "Shiny"
+  },
+  "shiny charjabug": {
+    "Rarity": "Shiny"
+  },
+  "shiny vikavolt": {
+    "Rarity": "Shiny"
+  },
+  "shiny crabrawler": {
+    "Rarity": "Shiny"
+  },
+  "shiny crabominable": {
+    "Rarity": "Shiny"
+  },
+  "shiny oricorio": {
+    "Rarity": "Shiny"
+  },
+  "shiny cutiefly": {
+    "Rarity": "Shiny"
+  },
+  "shiny ribombee": {
+    "Rarity": "Shiny"
+  },
+  "shiny rockruff": {
+    "Rarity": "Shiny"
+  },
+  "shiny lycanroc": {
+    "Rarity": "Shiny"
+  },
+  "shiny wishiwashi": {
+    "Rarity": "Shiny"
+  },
+  "shiny mareanie": {
+    "Rarity": "Shiny"
+  },
+  "shiny toxapex": {
+    "Rarity": "Shiny"
+  },
+  "shiny mudbray": {
+    "Rarity": "Shiny"
+  },
+  "shiny mudsdale": {
+    "Rarity": "Shiny"
+  },
+  "shiny dewpider": {
+    "Rarity": "Shiny"
+  },
+  "shiny araquanid": {
+    "Rarity": "Shiny"
+  },
+  "shiny fomantis": {
+    "Rarity": "Shiny"
+  },
+  "shiny lurantis": {
+    "Rarity": "Shiny"
+  },
+  "shiny morelull": {
+    "Rarity": "Shiny"
+  },
+  "shiny shiinotic": {
+    "Rarity": "Shiny"
+  },
+  "shiny salandit": {
+    "Rarity": "Shiny"
+  },
+  "shiny salazzle": {
+    "Rarity": "Shiny"
+  },
+  "shiny stufful": {
+    "Rarity": "Shiny"
+  },
+  "shiny bewear": {
+    "Rarity": "Shiny"
+  },
+  "shiny bounsweet": {
+    "Rarity": "Shiny"
+  },
+  "shiny steenee": {
+    "Rarity": "Shiny"
+  },
+  "shiny tsareena": {
+    "Rarity": "Shiny"
+  },
+  "shiny comfey": {
+    "Rarity": "Shiny"
+  },
+  "shiny oranguru": {
+    "Rarity": "Shiny"
+  },
+  "shiny passimian": {
+    "Rarity": "Shiny"
+  },
+  "shiny wimpod": {
+    "Rarity": "Shiny"
+  },
+  "shiny golisopod": {
+    "Rarity": "Shiny"
+  },
+  "shiny sandygast": {
+    "Rarity": "Shiny"
+  },
+  "shiny palossand": {
+    "Rarity": "Shiny"
+  },
+  "shiny pyukumuku": {
+    "Rarity": "Shiny"
+  },
+  "shiny type: null": {
+    "Rarity": "Shiny"
+  },
+  "shiny silvally": {
+    "Rarity": "Shiny"
+  },
+  "shiny minior": {
+    "Rarity": "Shiny"
+  },
+  "shiny komala": {
+    "Rarity": "Shiny"
+  },
+  "shiny turtonator": {
+    "Rarity": "Shiny"
+  },
+  "shiny togedemaru": {
+    "Rarity": "Shiny"
+  },
+  "shiny mimikyu": {
+    "Rarity": "Shiny"
+  },
+  "shiny bruxish": {
+    "Rarity": "Shiny"
+  },
+  "shiny drampa": {
+    "Rarity": "Shiny"
+  },
+  "shiny dhelmise": {
+    "Rarity": "Shiny"
+  },
+  "shiny jangmo-o": {
+    "Rarity": "Shiny"
+  },
+  "shiny hakamo-o": {
+    "Rarity": "Shiny"
+  },
+  "shiny kommo-o": {
+    "Rarity": "Shiny"
+  },
+  "shiny tapu-koko": {
+    "Rarity": "Shiny"
+  },
+  "shiny tapu-lele": {
+    "Rarity": "Shiny"
+  },
+  "shiny tapu-bulu": {
+    "Rarity": "Shiny"
+  },
+  "shiny tapu-fini": {
+    "Rarity": "Shiny"
+  },
+  "shiny cosmog": {
+    "Rarity": "Shiny"
+  },
+  "shiny cosmoem": {
+    "Rarity": "Shiny"
+  },
+  "shiny solgaleo": {
+    "Rarity": "Shiny"
+  },
+  "shiny lunala": {
+    "Rarity": "Shiny"
+  },
+  "shiny nihilego": {
+    "Rarity": "Shiny"
+  },
+  "shiny buzzwole": {
+    "Rarity": "Shiny"
+  },
+  "shiny pheromosa": {
+    "Rarity": "Shiny"
+  },
+  "shiny xurkitree": {
+    "Rarity": "Shiny"
+  },
+  "shiny celesteela": {
+    "Rarity": "Shiny"
+  },
+  "shiny kartana": {
+    "Rarity": "Shiny"
+  },
+  "shiny guzzlord": {
+    "Rarity": "Shiny"
+  },
+  "shiny necrozma": {
+    "Rarity": "Shiny"
+  },
+  "shiny magearna": {
+    "Rarity": "Shiny"
+  },
+  "shiny marshadow": {
+    "Rarity": "Shiny"
+  },
+  "shiny poipole": {
+    "Rarity": "Shiny"
+  },
+  "shiny naganadel": {
+    "Rarity": "Shiny"
+  },
+  "shiny stakataka": {
+    "Rarity": "Shiny"
+  },
+  "shiny blacephalon": {
+    "Rarity": "Shiny"
+  },
+  "shiny zeraora": {
+    "Rarity": "Shiny"
+  },
+  "shiny meltan": {
+    "Rarity": "Shiny"
+  },
+  "shiny melmetal": {
+    "Rarity": "Shiny"
+  },
+  "shiny grookey": {
+    "Rarity": "Shiny"
+  },
+  "shiny thwackey": {
+    "Rarity": "Shiny"
+  },
+  "shiny rillaboom": {
+    "Rarity": "Shiny"
+  },
+  "shiny scorbunny": {
+    "Rarity": "Shiny"
+  },
+  "shiny raboot": {
+    "Rarity": "Shiny"
+  },
+  "shiny cinderace": {
+    "Rarity": "Shiny"
+  },
+  "shiny sobble": {
+    "Rarity": "Shiny"
+  },
+  "shiny drizzile": {
+    "Rarity": "Shiny"
+  },
+  "shiny inteleon": {
+    "Rarity": "Shiny"
+  },
+  "shiny skwovet": {
+    "Rarity": "Shiny"
+  },
+  "shiny greedent": {
+    "Rarity": "Shiny"
+  },
+  "shiny rookidee": {
+    "Rarity": "Shiny"
+  },
+  "shiny corvisquire": {
+    "Rarity": "Shiny"
+  },
+  "shiny corviknight": {
+    "Rarity": "Shiny"
+  },
+  "shiny blipbug": {
+    "Rarity": "Shiny"
+  },
+  "shiny dottler": {
+    "Rarity": "Shiny"
+  },
+  "shiny orbeetle": {
+    "Rarity": "Shiny"
+  },
+  "shiny nickit": {
+    "Rarity": "Shiny"
+  },
+  "shiny thievul": {
+    "Rarity": "Shiny"
+  },
+  "shiny gossifleur": {
+    "Rarity": "Shiny"
+  },
+  "shiny eldegoss": {
+    "Rarity": "Shiny"
+  },
+  "shiny wooloo": {
+    "Rarity": "Shiny"
+  },
+  "shiny dubwool": {
+    "Rarity": "Shiny"
+  },
+  "shiny chewtle": {
+    "Rarity": "Shiny"
+  },
+  "shiny drednaw": {
+    "Rarity": "Shiny"
+  },
+  "shiny yamper": {
+    "Rarity": "Shiny"
+  },
+  "shiny boltund": {
+    "Rarity": "Shiny"
+  },
+  "shiny rolycoly": {
+    "Rarity": "Shiny"
+  },
+  "shiny carkol": {
+    "Rarity": "Shiny"
+  },
+  "shiny coalossal": {
+    "Rarity": "Shiny"
+  },
+  "shiny applin": {
+    "Rarity": "Shiny"
+  },
+  "shiny flapple": {
+    "Rarity": "Shiny"
+  },
+  "shiny appletun": {
+    "Rarity": "Shiny"
+  },
+  "shiny silicobra": {
+    "Rarity": "Shiny"
+  },
+  "shiny sandaconda": {
+    "Rarity": "Shiny"
+  },
+  "shiny cramorant": {
+    "Rarity": "Shiny"
+  },
+  "shiny arrokuda": {
+    "Rarity": "Shiny"
+  },
+  "shiny barraskewda": {
+    "Rarity": "Shiny"
+  },
+  "shiny toxel": {
+    "Rarity": "Shiny"
+  },
+  "shiny toxtricity": {
+    "Rarity": "Shiny"
+  },
+  "shiny sizzlipede": {
+    "Rarity": "Shiny"
+  },
+  "shiny centiskorch": {
+    "Rarity": "Shiny"
+  },
+  "shiny clobbopus": {
+    "Rarity": "Shiny"
+  },
+  "shiny grapploct": {
+    "Rarity": "Shiny"
+  },
+  "shiny sinistea": {
+    "Rarity": "Shiny"
+  },
+  "shiny polteageist": {
+    "Rarity": "Shiny"
+  },
+  "shiny hatenna": {
+    "Rarity": "Shiny"
+  },
+  "shiny hattrem": {
+    "Rarity": "Shiny"
+  },
+  "shiny hatterene": {
+    "Rarity": "Shiny"
+  },
+  "shiny impidimp": {
+    "Rarity": "Shiny"
+  },
+  "shiny morgrem": {
+    "Rarity": "Shiny"
+  },
+  "shiny grimmsnarl": {
+    "Rarity": "Shiny"
+  },
+  "shiny obstagoon": {
+    "Rarity": "Shiny"
+  },
+  "shiny perrserker": {
+    "Rarity": "Shiny"
+  },
+  "shiny cursola": {
+    "Rarity": "Shiny"
+  },
+  "shiny sirfetch'd": {
+    "Rarity": "Shiny"
+  },
+  "shiny mr. rime": {
+    "Rarity": "Shiny"
+  },
+  "shiny runerigus": {
+    "Rarity": "Shiny"
+  },
+  "shiny milcery": {
+    "Rarity": "Shiny"
+  },
+  "shiny alcremie": {
+    "Rarity": "Shiny"
+  },
+  "shiny falinks": {
+    "Rarity": "Shiny"
+  },
+  "shiny pincurchin": {
+    "Rarity": "Shiny"
+  },
+  "shiny snom": {
+    "Rarity": "Shiny"
+  },
+  "shiny frosmoth": {
+    "Rarity": "Shiny"
+  },
+  "shiny stonjourner": {
+    "Rarity": "Shiny"
+  },
+  "shiny eiscue": {
+    "Rarity": "Shiny"
+  },
+  "shiny indeedee": {
+    "Rarity": "Shiny"
+  },
+  "shiny morpeko": {
+    "Rarity": "Shiny"
+  },
+  "shiny cufant": {
+    "Rarity": "Shiny"
+  },
+  "shiny copperajah": {
+    "Rarity": "Shiny"
+  },
+  "shiny dracozolt": {
+    "Rarity": "Shiny"
+  },
+  "shiny arctozolt": {
+    "Rarity": "Shiny"
+  },
+  "shiny dracovish": {
+    "Rarity": "Shiny"
+  },
+  "shiny arctovish": {
+    "Rarity": "Shiny"
+  },
+  "shiny duraludon": {
+    "Rarity": "Shiny"
+  },
+  "shiny dreepy": {
+    "Rarity": "Shiny"
+  },
+  "shiny drakloak": {
+    "Rarity": "Shiny"
+  },
+  "shiny dragapult": {
+    "Rarity": "Shiny"
+  },
+  "shiny zacian": {
+    "Rarity": "Shiny"
+  },
+  "shiny zamazenta": {
+    "Rarity": "Shiny"
+  },
+  "shiny eternatus": {
+    "Rarity": "Shiny"
+  },
+  "shiny kubfu": {
+    "Rarity": "Shiny"
+  },
+  "shiny urshifu": {
+    "Rarity": "Shiny"
+  },
+  "shiny zarude": {
+    "Rarity": "Shiny"
+  },
+  "shiny regieleki": {
+    "Rarity": "Shiny"
+  },
+  "shiny regidrago": {
+    "Rarity": "Shiny"
+  },
+  "shiny glastrier": {
+    "Rarity": "Shiny"
+  },
+  "shiny spectrier": {
+    "Rarity": "Shiny"
+  },
+  "shiny calyrex": {
+    "Rarity": "Shiny"
+  },
+  "shiny sprigatito": {
+    "Rarity": "Shiny"
+  },
+  "shiny floragato": {
+    "Rarity": "Shiny"
+  },
+  "shiny meowscarada": {
+    "Rarity": "Shiny"
+  },
+  "shiny fuecoco": {
+    "Rarity": "Shiny"
+  },
+  "shiny crocalor": {
+    "Rarity": "Shiny"
+  },
+  "shiny skeledirge": {
+    "Rarity": "Shiny"
+  },
+  "shiny quaxly": {
+    "Rarity": "Shiny"
+  },
+  "shiny quaxwell": {
+    "Rarity": "Shiny"
+  },
+  "shiny quaquaval": {
+    "Rarity": "Shiny"
+  },
+  "shiny deoxys-attack": {
+    "Rarity": "Shiny"
+  },
+  "shiny deoxys-defense": {
+    "Rarity": "Shiny"
+  },
+  "shiny deoxys-speed": {
+    "Rarity": "Shiny"
+  }
+}

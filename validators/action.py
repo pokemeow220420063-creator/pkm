@@ -1,0 +1,10 @@
+class Action:
+    RETRY = 'retry'
+    SOLVE_CAPTCHA = 'solve_captcha'
+    WAIT = 'wait'
+    CATCH_AGAIN = 'catch_again'
+    STOP_BOT = 'stop_bot'
+    PAUSE = 'pause'
+    PROCEED = 'proceed'
+    SKIP = 'skip'
+    REFRESH = 'refresh'
